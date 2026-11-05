@@ -49,9 +49,13 @@ The individual businesses — yes. Refining (commodity processing), telecom (tol
 | Net Profit Growth YoY | — | -0.1% | 20.9% | 10.4% | 0.1% | 34.8% | 26.3% | 9.2% | 6.7% | 2.9% | — |
 | **EPS (₹)** | 21.51 | 21.55 | 26.69 | 29.28 | 29.10 | 38.75 | 44.87 | 49.29 | 51.45 | **51.47** | **61.49** |
 | EPS Growth YoY | — | 0.2% | 23.8% | 9.7% | -0.6% | 33.2% | 15.8% | 9.9% | 4.4% | 0.0% | — |
-| EBITDA (Op Profit) | 41,781 | 46,307 | 64,315 | 84,250 | 89,266 | 80,790 | 1,08,581 | 1,42,318 | 1,62,498 | 1,65,598 | 1,78,640 |
-| EBITDA Margin % | 15% | 15% | 16% | 15% | 15% | 17% | 16% | 16% | 18% | 17% | 17% |
+| **EBIT (Op Profit − D&A)** | 30,216 | 34,661 | 47,609 | 63,316 | 67,063 | 54,218 | 78,799 | 1,02,015 | 1,11,666 | **1,12,462** | 1,22,281 |
+| **EBIT Margin %** | 11.1% | 11.4% | **12.2%** | 11.1% | 11.2% | 11.6% | 11.3% | 11.6% | **12.4%** | 11.7% | 11.9% |
+| Shares Outstanding (Cr, diluted) | ~590 | ~590 | ~1,184 | ~1,184 | ~1,184 | ~1,200 | ~1,353 | ~1,353 | ~1,353 | ~1,353 | ~1,353 |
+| Shares Change YoY | — | — | ~100% (bonus) | 0% | 0% | ~1.4% | ~12.7% (bonus) | 0% | 0% | 0% | — |
 | Dividend Payout % | 10% | 11% | 10% | 10% | 10% | 9% | 9% | 9% | 10% | 11% | — |
+
+*Note: Screener does not separately report Gross Profit or Gross Margin for RIL — the 'Expenses' line bundles COGS with operating expenses. EBIT is computed as Screener's Operating Profit (which is EBITDA-equivalent, pre-D&A) minus Depreciation & Amortisation. Per the Buffett/Munger valuation philosophy, EBITDA is not tracked as a standalone metric — EBIT is the true operating profit after the capital the business consumes. Screener's OPM is retained for reference but EBIT Margin is the primary profitability measure.*
 
 ### Trend Narrative
 
@@ -90,13 +94,17 @@ The individual businesses — yes. Refining (commodity processing), telecom (tol
 ### Key Balance Sheet Metrics
 
 | Metric | Mar 2016 | Mar 2017 | Mar 2018 | Mar 2019 | Mar 2020 | Mar 2021 | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 |
-|---|---|---|---|---|---|---|---|---|---|
-| Debt/Equity | 0.84 | 0.82 | 0.82 | 0.79 | **0.79** | **0.40** | 0.41 | 0.63 | 0.44 | 0.43 |
-| Net Debt (Debt - Cash proxy) | ~1,60,000 | ~1,80,000 | ~2,00,000 | ~2,30,000 | ~2,50,000 | ~1,50,000 | ~1,80,000 | ~3,00,000 | ~2,00,000 | ~2,20,000 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Debt/Equity | 0.84 | 0.82 | 0.82 | 0.79 | **0.79** | **0.40** | 0.41 | 0.63 | 0.44 | 0.44 |
+| Net Debt (Debt − Cash proxy) | ~1,60,000 | ~1,80,000 | ~2,00,000 | ~2,30,000 | ~2,50,000 | ~1,50,000 | ~1,80,000 | ~3,00,000 | ~2,00,000 | ~2,20,000 |
+| **Debt/EBIT** | **6.4x** | 6.3x | 5.0x | 4.9x | **5.3x** | 5.1x | 4.0x | 4.4x | **3.1x** | **3.3x** |
+| **Net Debt/Owner Earnings** | ~5.4x | ~5.2x | ~4.2x | ~5.8x | ~6.3x | ~2.8x | ~2.7x | ~4.1x | ~2.5x | **~2.7x** |
+| **Interest Coverage (EBIT/Interest)** | **8.2x** | **9.0x** | 5.9x | 3.8x | 3.0x | **2.6x** | 5.4x | 5.2x | 4.8x | 4.6x |
 | Current Ratio | — | — | — | — | — | — | — | — | — | 1.10 |
-| Quick Ratio | — | — | — | — | — | — | — | — | — | 0.75 |
 | Book Value Per Share (₹) | ~396 | ~446 | ~247* | ~326 | ~354 | ~543 | ~576 | ~529 | ~587 | 623→**648** |
-| Debt/EBITDA | 4.7x | 4.7x | 3.7x | 3.7x | 4.0x | 3.5x | 2.9x | 3.2x | 2.2x | 2.3x |
+| Tangible Book Value/Share (₹) | ~390 | ~440 | ~240 | ~320 | ~350 | ~540 | ~573 | ~526 | ~584 | ~645 |
+
+*Goodwill note: RIL reports minimal standalone goodwill; consolidated goodwill arises primarily from Jio Platforms and Reliance Retail acquisitions but is not separately disclosed in Screener's consolidated view. Tangible Book Value Per Share is estimated as BVPS minus (estimated goodwill / diluted shares) — the gap is small (~₹3-5/share) given RIL's enormous asset base.*
 
 *Note: Screener retrospectively adjusts EPS for corporate actions but the BVPS series may have a share-base discontinuity: FY16-FY17 figures appear to use the FY18-bonus-adjusted share count (~590 Cr shares), while FY18-FY25 figures are on the fully-adjusted basis (both FY18 and FY25 bonuses, ~1,184-1,353 Cr shares). This means FY16-FY17 BVPS figures are approximately double what they would be on the fully-adjusted current share base, creating an apparent sharp drop from FY17 (~446) to FY18 (~247) that is partly an artefact. FY2025 face value adjusted for 1:1 bonus issue (shares doubled from ~676 Cr to ~1,353 Cr).*
 
@@ -108,12 +116,12 @@ The individual businesses — yes. Refining (commodity processing), telecom (tol
 
 **Concerns:**
 - **Total debt of ₹3,74,313 Cr is enormous in absolute terms.** Interest expense of ₹24,269 Cr consumes roughly 15% of operating profit.
-- **Interest coverage of 5.36x is adequate but not comfortable.** Buffett prefers >8-10x.
+- **Interest coverage (EBIT/Interest) of 4.6x is adequate but not comfortable.** Buffett prefers >8-10x. This has declined from 8-9x a decade ago to under 5x as the debt-funded expansion in telecom and retail increased interest costs while EBIT grew more slowly.
 - **CWIP of ₹2,62,358 Cr** (₹2.6 lakh crore in capital work-in-progress) represents massive ongoing capital commitments, primarily for New Energy projects. This will convert to fixed assets AND depreciation in coming years.
 - **Other Liabilities have ballooned from ₹1.7L Cr in FY16 to ₹7.3L Cr in FY25** — this needs scrutiny (likely includes Jio/Retail operational liabilities and deferred revenue).
 
 **Positives:**
-- Debt/EBITDA has improved from 4.7x to 2.3x over the decade — a meaningful improvement.
+- Debt/EBIT has improved from 6.4x to 3.3x over the decade — a meaningful improvement reflecting both deleveraging and operating profit growth.
 - Current ratio of 1.10 means the company can meet short-term obligations.
 - No promoter pledge (0%) is a strong positive.
 
@@ -157,7 +165,7 @@ The individual businesses — yes. Refining (commodity processing), telecom (tol
 
 **The FY21 anomaly** is striking: CFO was only ₹26,958 Cr (collapsed due to working capital) while the company simultaneously invested ₹1,42,385 Cr. This was funded by ₹1,01,904 Cr in financing (rights issue + Jio stake sales). Without that equity raise, the balance sheet would have been severely stressed.
 
-**Dividend payout has been stingy at 9-11%** — RIL retains ~90% of earnings but the returns on that retained capital (ROE of 8-9%) are mediocre. **This is a critical failure of Buffett's $1 test** (addressed in Section 9).
+**Dividend payout has been stingy at 9-11%** — RIL retains ~90% of earnings but the returns on that retained capital (ROE of 8-9%) are mediocre. **This is a critical failure of Buffett's $1 test** (addressed in Section 12).
 
 **No buybacks have been conducted**, despite the stock trading at what management might consider reasonable valuations. This suggests management prefers to deploy ALL capital into new projects rather than return it to shareholders.
 
@@ -165,7 +173,125 @@ The individual businesses — yes. Refining (commodity processing), telecom (tol
 
 ---
 
-## 5. CAPEX QUALITY ANALYSIS — Growth vs. Maintenance CapEx
+
+## 5. KEY RATIOS — The Quality Scorecard (10-12 Year View)
+
+> **Purpose:** Before diving into deep analysis, present a bird's-eye dashboard of the most important financial quality ratios across the longest available period. This is the first-pass Buffett quality filter.
+
+### Part A: Key Ratio Table
+
+| Ratio | FY15 | FY16 | FY17 | FY18 | FY19 | FY20 | FY21 | FY22 | FY23 | FY24 | FY25 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| ROCE % | 9 | 10 | 10 | 11 | **12** | 11 | **8** | 8 | 9 | 10 | 10 |
+| ROE % (Screener) | ~11 | **~13** | ~12 | ~13 | ~12 | ~10 | **~8** | ~9 | ~10 | ~10 | 8.4 |
+| ROIC % (est.) | ~9 | ~10 | ~11 | ~12 | **~13** | ~11 | **~7** | ~8 | ~9 | ~11 | ~10.6 |
+| Debt/Equity | **0.77** | 0.84 | 0.82 | 0.82 | 0.79 | 0.79 | **0.40** | 0.41 | 0.63 | 0.44 | 0.44 |
+| OPM % (pre-D&A, Screener) | **10** | 15 | 15 | 16 | 15 | 15 | 17 | 16 | 16 | **18** | 17 |
+| **EBIT Margin %** | **6.9** | 11.1 | 11.4 | **12.2** | 11.1 | 11.2 | 11.6 | 11.3 | 11.6 | **12.4** | 11.7 |
+| NPM % | **6.3** | 11.0 | 9.8 | 9.2 | 7.0 | 6.7 | **11.5** | 9.8 | 8.5 | 8.8 | 8.4 |
+| Debtor Days | **5** | 6 | 10 | 16 | **19** | 12 | 15 | 12 | 12 | 13 | 16 |
+| Inventory Days | **66** | 90 | 84 | 83 | 63 | 67 | **102** | 83 | 87 | 95 | 85 |
+| Cash Conversion Cycle | **-46** | -21 | -38 | -46 | -18 | -9 | -19 | -27 | **7** | -3 | -8 |
+| Working Capital Days | -64 | -148 | **-179** | -179 | -108 | -158 | **-58** | -56 | -66 | -53 | -68 |
+| Interest Coverage (EBIT) | **7.8** | 8.2 | **9.0** | 5.9 | 3.8 | 3.0 | **2.6** | 5.4 | 5.2 | 4.8 | 4.6 |
+| Dividend Payout % | **12** | 10 | 11 | 10 | 10 | 10 | **9** | 9 | 9 | 10 | 11 |
+
+*Note: ROE figures for FY15-FY24 are from Screener's reported values (which use NP attributable to parent); FY25 uses the latest Screener-reported 8.4%. EBIT = Screener's Operating Profit minus D&A. Interest Coverage = EBIT / Interest Expense.*
+
+### Part B: Buffett's Quality Checklist
+
+| Criterion | Benchmark | Company Score | Verdict |
+|---|---|---|---|
+| ROE > 15% consistently | >15% | ~9% (10Y avg, Screener) | ❌ |
+| ROCE > 15% | >15% | 8-12% (range) | ❌ |
+| Debt/Equity < 0.5 | <0.5 | 0.44 (FY25); was >0.7 pre-FY21 | ⚠️ Recently improved |
+| Consistent profit growth | Growing | 10% CAGR 10Y (Screener) | ⚠️ Decelerating |
+| Sales growth | Growing | 15% CAGR 10Y (Screener) | ✅ |
+| Positive Free Cash Flow | Positive | ₹41,079 Cr (FY25); historically lumpy | ⚠️ |
+| Promoter/Insider holding | Aligned | 50.1% (Ambani family) | ✅ |
+| Dividend payout | Paying | ~10% avg (low) | ⚠️ Low payout |
+| EBIT Margin stability | Stable | 11-12% range (5Y), stable | ✅ |
+| Moat / Pricing Power | Identifiable | Jio: oligopoly pricing. O2C: commodity pricing. Mixed. | ⚠️ |
+| ROIC > 15% | >15% | ~10-13% (range) | ❌ |
+| Earnings yield | Reasonable | 4.0% (at 24.8x PE) — barely above risk-free | ❌ |
+
+> *Note on ROIC:* Buffett evaluates returns on incremental invested capital intuitively from business economics rather than from a formulaic ROIC calculation. For RIL, the key insight is that returns on incremental capital (especially in O2C and New Energy) have been persistently below 12%, which is the threshold Buffett would require for a capital-intensive business.
+
+> *"The key to investing is not assessing how much an industry is going to affect society, or how much it will grow, but rather determining the competitive advantage of any given company and, above all, the durability of that advantage."* — Warren Buffett
+
+**Ratio-to-Moat Connection:** The stubbornly sub-10% ROCE and sub-9% ROE over the past decade — despite revenue growing 15% CAGR — reveals a business that can GROW but cannot earn HIGH RETURNS on its growth capital. This is the hallmark of a capital-intensive conglomerate without strong pricing power: Jio has oligopoly moat (stable EBIT margins), but O2C is commodity-driven and New Energy is capital-absorbing with unproven returns. The ratio picture says: "big business, mediocre returns, no widening moat."
+
+---
+
+
+## 6. QUARTERLY TREND ANALYSIS — Recent Momentum
+
+> **Purpose:** Annual data tells you where the business HAS BEEN. Quarterly data tells you where it IS GOING.
+
+### Consolidated Quarterly Data (₹ Crores)
+
+| Metric | Mar23 | Jun23 | Sep23 | Dec23 | Mar24 | Jun24 | Sep24 | Dec24 | Mar25 | Jun25 | Sep25 | Dec25 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Sales | 2,12,834 | 2,07,559 | 2,31,886 | 2,25,086 | 2,36,533 | 2,31,784 | 2,31,535 | 2,39,986 | **2,61,388** | 2,43,632 | 2,54,623 | 2,64,905 |
+| YoY Sales Growth % | — | — | — | — | 11% | 12% | 0% | 7% | 11% | 5% | 10% | 10% |
+| Operating Profit (pre-D&A) | 38,356 | 38,093 | 40,968 | 40,656 | 42,516 | 38,765 | 39,058 | **43,789** | 43,832 | 42,905 | **45,885** | 46,018 |
+| OPM % (pre-D&A) | **18** | 18 | 18 | 18 | 18 | 17 | 17 | 18 | 17 | 18 | 18 | **17** |
+| Depreciation | **11,452** | 11,775 | 12,585 | 12,903 | 13,569 | 13,596 | 12,880 | 13,181 | 13,479 | 13,842 | 14,416 | **14,622** |
+| **EBIT** | 26,904 | 26,318 | 28,383 | 27,753 | 28,947 | **25,169** | 26,178 | 30,608 | 30,353 | 29,063 | **31,469** | 31,396 |
+| **EBIT Margin %** | 12.6 | 12.7 | **12.2** | 12.3 | 12.2 | **10.9** | 11.3 | **12.8** | 11.6 | 11.9 | 12.4 | 11.9 |
+| Net Profit | 21,327 | 18,258 | 19,878 | 19,641 | 21,243 | **17,445** | 19,323 | 21,930 | 22,611 | **30,783** | 22,092 | 22,290 |
+| NPM % | **10.0** | 8.8 | 8.6 | 8.7 | 9.0 | **7.5** | 8.3 | 9.1 | 8.7 | **12.6** | 8.7 | 8.4 |
+| EPS (₹) | 14.26 | 11.83 | 12.85 | 12.76 | 14.01 | **11.19** | 12.24 | 13.70 | 14.34 | **19.95** | 13.42 | 13.78 |
+
+*Note: Jun25 quarter includes exceptional other income of ~₹15,119 Cr (vs normal ~₹4,000-5,000 Cr), inflating NP and EPS. EBIT = Operating Profit (pre-D&A) minus Depreciation.*
+
+### Key Observations:
+
+**1. Revenue Trajectory:** Revenue is growing modestly at 5-11% YoY, with Q3FY26 (Dec25) being the strongest recent quarter at ₹2,64,905 Cr. Growth is driven by Retail and Jio segments, partially offset by volatile O2C pricing.
+
+**2. Margin Trend:** OPM (pre-D&A) has been remarkably stable at 17-18% for 12 quarters. **However, EBIT margin tells a more nuanced story** — it dipped to 10.9% in Jun24 (reflecting rising D&A from the New Energy capex cycle) before recovering to 11.9-12.4%. The gap between OPM (17-18%) and EBIT Margin (11-12%) reflects the ~₹13,000-14,600 Cr quarterly D&A burden — a REAL cost of doing business that EBITDA-based analysis would ignore entirely.
+
+**3. Normalised Quarterly EPS Run-Rate:** Stripping out the Jun25 exceptional (estimated normalised Jun25 EPS ~₹16.9 vs reported ₹19.95), the normalised TTM EPS is approximately **₹58.4** (annualised from the last 3 "clean" quarters: ₹13.42 + ₹13.78 + ₹14.34 = ₹41.54 → annualised ~₹55.4). The FY25 full-year EPS of ₹51.47 remains the most conservative baseline.
+
+**4. Red Flags:** The Jun24 quarter was notably weak (lowest EBIT margin at 10.9%, lowest NP at ₹17,445 Cr) — driven by O2C margin compression. Jun25's blowout NP (₹30,783 Cr) was entirely driven by exceptional income, not operating improvement. Underlying quarterly earnings power is ~₹20,000-22,000 Cr, or ₹13-14 per share.
+
+> *"In the business world, the rearview mirror is always clearer than the windshield."* — Warren Buffett. The quarterly data reveals a business that is **Cruising at steady state** — stable margins, modest growth, no acceleration. This is predictable (a Buffett virtue) but at a mid-20s PE multiple, "steady-state cruising" is already priced in. There is no earnings acceleration to drive upside.
+
+---
+
+
+## 7. SHAREHOLDING PATTERN — Who Owns the Company?
+
+> **Purpose:** Ownership tells you who believes in the business — and who is leaving.
+
+### Quarterly Shareholding Trend
+
+| Holder | Jun23 | Sep23 | Dec23 | Mar24 | Jun24 | Sep24 | Dec24 | Mar25 | Trend |
+|---|---|---|---|---|---|---|---|---|---|
+| Promoters (Ambani family) | 50.39% | 50.27% | 50.30% | 50.31% | 50.33% | 50.24% | 50.13% | 50.10% | ↓ (marginal) |
+| FIIs / FPIs | **22.55%** | 22.60% | 22.13% | 22.06% | 21.75% | 21.30% | **19.16%** | 19.07% | ↓↓ (significant) |
+| DIIs (MFs + Insurance + PFs) | **16.13%** | 15.99% | 16.59% | 16.98% | 17.30% | 17.61% | 19.02% | **19.36%** | ↑↑ (strong) |
+| Government | 0.17% | 0.17% | 0.18% | 0.19% | 0.19% | 0.19% | 0.18% | 0.17% | → |
+| Public / Retail | 10.76% | 10.98% | 10.80% | 10.46% | 10.43% | 10.67% | 11.52% | 11.29% | → |
+| No. of Shareholders | 35.07L | 36.99L | 36.14L | 34.63L | 34.93L | 38.35L | 47.15L | **47.66L** | ↑ |
+
+### Analysis:
+
+**1. Promoter/Insider Holding:** The Ambani family holds a stable ~50% stake — exactly at the regulatory minimum for maintaining control. The marginal decline from 50.39% to 50.10% over 8 quarters is negligible and likely reflects ESOP dilution rather than active selling. **No pledging of promoter shares — a strong positive.** Ambani family's skin in the game (₹~9.5 lakh Cr of personal wealth tied to RIL) is unquestionable.
+
+**2. FII/FPI Trend:** **Significant and sustained FII exit** — from 22.55% to 19.07% over 8 quarters, a reduction of ~3.5 percentage points representing approximately ₹65,000-70,000 Cr of selling. This is a major institutional de-rating signal, likely driven by: valuation concerns (PE compression from 30x+ to mid-20s), global EM rebalancing, and disappointment with earnings growth deceleration.
+
+**3. DII Trend:** **DIIs have been aggressively accumulating** — from 16.13% to 19.36%, absorbing almost all of the FII selling. This is the classic "DII buying into FII selling" pattern — domestic mutual funds see value (or index compulsion) that foreign money is ignoring.
+
+**4. Retail/Public Trend:** Broadly stable at 10-11%, but the number of shareholders has surged from 35L to 47.66L (+36%) — indicating broadening retail ownership, likely post-bonus issue.
+
+**5. Contrarian Signal Check:** FIIs selling into DII buying at a declining share price is a **mild contrarian bullish signal** — but the FII exit is rational (the stock is expensive on fundamentals). This is not a "panic selling into deep value" setup; it's institutional rebalancing from an overweight position in a fully-valued stock.
+
+> *"Be fearful when others are greedy, and greedy when others are fearful."* — Warren Buffett. The FII exodus from RIL is driven by valuation discipline, not fear. There is no panic to exploit here — just a gradual institutional rotation that correctly reflects the stock's full valuation.
+
+---
+
+## 8. CAPEX QUALITY ANALYSIS — Growth vs. Maintenance CapEx
 
 ### Capital Expenditure Trends
 
@@ -209,7 +335,7 @@ For RIL, the D&A roughly covers maintenance needs, so reported net income is a f
 
 ---
 
-## 6. RETURN ON CAPITAL — The Buffett Quality Test
+## 9. RETURN ON CAPITAL — The Buffett Quality Test
 
 ### Returns Over Time
 
@@ -239,7 +365,7 @@ The 10-year average ROE is 9%, the 5-year average is 8%, and the 3-year average 
 
 ---
 
-## 7. COMPETITIVE POSITION & MOAT ANALYSIS
+## 10. COMPETITIVE POSITION & MOAT ANALYSIS
 
 ### Moat Type Assessment
 
@@ -282,7 +408,7 @@ The consolidated moat is **Moderate** — anchored by Jio's strong telecom posit
 > **Buffett:** *"In business, I look for economic castles protected by unbreachable moats."* RIL's castle is large and imposing, but the moat requires constant deepening through new capex. A truly great moat deepens ITSELF over time without requiring the king's treasury.
 
 ---
-## 8. SCALABILITY CHECK — Can This Business Scale and Is It Scaling?
+## 11. SCALABILITY CHECK — Can This Business Scale and Is It Scaling?
 
 ### Part A: The Unit Economics of Scaling
 
@@ -373,7 +499,7 @@ The one bright spot is negative working capital — RIL's suppliers effectively 
 
 ---
 
-## 9. MANAGEMENT QUALITY & BUFFETT'S $1 TEST
+## 12. MANAGEMENT QUALITY & BUFFETT'S $1 TEST
 
 ### Buffett's $1 Test
 
@@ -413,7 +539,7 @@ The one bright spot is negative working capital — RIL's suppliers effectively 
 
 ---
 
-## 10. OPERATING METRICS — Industry-Specific KPIs
+## 13. OPERATING METRICS — Industry-Specific KPIs
 
 ### Jio Platforms — Telecom KPIs
 
@@ -456,20 +582,21 @@ The one bright spot is negative working capital — RIL's suppliers effectively 
 
 ---
 
-## 11. VALUATION ANALYSIS — The Price You Pay Determines Your Return
+## 14. VALUATION ANALYSIS — The Price You Pay Determines Your Return
 
 ### Current Valuation Metrics
 
 | Metric | Current | 5Y Avg (est.) | 10Y Avg (est.) | Industry |
 |---|---|---|---|---|
+| **P/Owner Earnings** (primary Buffett-pure multiple) | **~23.4x** | — | — | — |
+| **Owner Earnings Yield** (OEPS/CMP) | **4.27%** | — | — | — |
 | P/E Ratio | **24.8x** | ~28x | ~22x | 13.0x |
 | P/B Ratio | **2.17x** | ~2.5x | ~1.8x | 1.90x |
-| EV/EBITDA | **~11.9x** | ~12x | ~10x | — |
+| **EV/EBIT** (secondary cross-check) | **~18.9x** | ~20x | ~16x | — |
 | Dividend Yield | **0.39%** | ~0.4% | ~0.5% | — |
 | Earnings Yield (1/PE) | **4.03%** | ~3.6% | ~4.5% | — |
 | PEG Ratio | **4.62** | — | — | — |
 | P/FCF (est.) | ~32x | — | — | — |
-| P/Owner Earnings | ~23x | — | — | — |
 | Price/Sales | ~2.0x | — | — | — |
 
 *Methodology notes: (a) P/E of 24.8x is Screener's reported figure, which uses its own EPS calculation (implied EPS ~₹56.8); using TTM EPS of ₹61.49 yields a PE of ~22.9x. The analysis uses Screener's 24.8x as the primary PE throughout for consistency with the data source. (b) EV/EBITDA uses EV = Market Cap (₹19,06,048 Cr) + Net Debt (~₹2,20,000 Cr) = ~₹21.26L Cr divided by TTM EBITDA of ₹1,78,640 Cr. (c) PEG of 4.62 (Screener-reported) implies a growth rate of ~5.4%, consistent with Screener's 3-year compounded profit growth of ~5%; using the 5-year EPS CAGR of ~12% would yield a PEG of ~2.1.*
@@ -502,7 +629,7 @@ RIL traded at 25-35x PE during 2020-2022 when the Jio and Retail excitement peak
 > **Buffett:** *"Price is what you pay; value is what you get."* At ₹1,408 and 24.8x earnings, you are paying a PREMIUM price for a MEDIOCRE-return (8.4% ROE) business with MODERATE growth. The price assumes things must go RIGHT; it provides insufficient margin of safety if things go WRONG.
 
 ---
-## 12. INTRINSIC VALUE & MARGIN OF SAFETY
+## 15. INTRINSIC VALUE & MARGIN OF SAFETY
 
 ### Traditional Buffett DCF — Three Scenarios
 
@@ -572,7 +699,7 @@ RIL traded at 25-35x PE during 2020-2022 when the Jio and Retail excitement peak
 
 ---
 
-## 13. REVERSE DCF — Napkin Math Reality Check
+## 16. REVERSE DCF — Napkin Math Reality Check
 
 ### Step 1: Establish Inputs
 
@@ -582,6 +709,8 @@ RIL traded at 25-35x PE during 2020-2022 when the Jio and Retail excitement peak
 | Current PE (Screener-reported) | 24.8x | Screener's PE uses its own EPS methodology (implied EPS ~₹56.8) |
 | TTM EPS (sum of last 4 quarters) | ₹61.49 | Screener (TTM); yields a PE of ~22.9x |
 | **EPS Used in Calculations** | **~₹56.8** | Implied by Screener PE 24.8x at CMP ₹1,408; used for consistency with all CAGR tables below |
+| **Owner Earnings Per Share (OEPS)** | **₹60.2** | Owner Earnings ₹81,445 Cr (Section 8) / 1,353.2 Cr diluted shares |
+| **Current P/OE** | **23.4x** | CMP ₹1,408 / OEPS ₹60.2 — the Buffett-pure valuation multiple |
 | Shares Outstanding (Diluted) | 1,353 Cr | Post-bonus |
 | Historical 5Y EPS CAGR | ~12% | ₹29.10 (FY20) → ₹51.47 (FY25), adjusted for bonus |
 | Historical 10Y EPS CAGR | ~12% | ₹21.51 (FY16) → ₹61.49 (TTM), adjusted |
@@ -629,15 +758,43 @@ RIL traded at 25-35x PE during 2020-2022 when the Jio and Retail excitement peak
 | 10 Years | 11.1% | 13.8% | 16.5% |
 | 15 Years | 10.2% | 12.3% | 14.3% |
 
+### Step 3B: Buffett-Pure Reverse DCF — Implied Owner Earnings Growth Required
+
+> **Why this matters:** EPS can be misleading for capital-intensive businesses — a company can grow EPS by underinvesting in maintenance. Owner Earnings strips this out and measures TRUE economic cash the business generates for its owner.
+
+**Terminal P/OE multiples** (typically lower than PE because OE < NI for capital-heavy businesses; for RIL, OE ≈ NI so P/OE ≈ PE): Mature (13x), Market Average (17x), Compounder (23x).
+
+#### Implied OEPS CAGR Needed (at Terminal P/OE = 17x — Market Average)
+
+| Holding Period | 10% Return | 15% Return | 20% Return |
+|---|---|---|---|
+| 5 Years | 17.2% | 22.9% | 28.7% |
+| 10 Years | 13.6% | 16.3% | 19.1% |
+| 15 Years | 12.4% | 14.4% | 16.5% |
+
+#### The Divergence Test — EPS vs. OEPS Implied Growth
+
+| Metric | At Terminal Mkt Avg PE/P(OE) | 10Y, 10% Hurdle |
+|---|---|---|
+| Implied EPS CAGR (from Step 3, TPE=20x) | 12.0% | |
+| Implied OEPS CAGR (from Step 3B, TP/OE=17x) | 13.6% | |
+| **Gap (OEPS − EPS)** | **1.6 pp** | |
+
+**Interpretation:** The gap is ≤2 pp, indicating that **RIL's Owner Earnings closely track reported Net Income** — depreciation roughly equals maintenance CapEx at the current scale. This means the EPS-based Reverse DCF is reliable for RIL; the business is not materially understating its capital consumption relative to D&A. Both EPS and OEPS verdicts tell a consistent story.
+
+> Buffett (2002 Letter): *"Trumpeting EBITDA is a particularly pernicious practice."* For RIL specifically, the EBIT/OEPS analysis confirms that D&A is a real cost, but maintenance CapEx ≈ D&A — so GAAP earnings are a fair proxy for economic earnings. This is better than many capital-intensive businesses where maintenance CapEx exceeds D&A.
+
 ### Step 4: Reality Check
 
-| Benchmark | EPS CAGR |
-|---|---|
-| India Nominal GDP Growth | 10-12% |
-| RIL 5Y Historical EPS CAGR | ~12% |
-| RIL 10Y Historical EPS CAGR | ~12% |
-| Industry Average Growth | 8-10% |
-| RIL 5Y Compounded Profit Growth (Screener) | 10% |
+| Benchmark | EPS CAGR | OEPS CAGR |
+|---|---|---|
+| India Nominal GDP Growth | 10-12% | 10-12% |
+| RIL 5Y Historical EPS CAGR | ~12% | ~12% |
+| RIL 10Y Historical EPS CAGR | ~12% | ~12% |
+| RIL 5Y Historical Owner Earnings CAGR | — | ~12% |
+| Industry Average Growth | 8-10% | 8-10% |
+| Analyst Consensus Forward | ~12-15% | — |
+| RIL 5Y Compounded Profit Growth (Screener) | 10% | — |
 
 **Traffic Light Assessment:**
 
@@ -647,9 +804,11 @@ To earn a **10% return over 10 years** at the current price:
 - At terminal PE of 22x: Need **11.1% EPS CAGR** → ~0.9x historical EPS CAGR → 🟢 **GREEN** (but requires PE to sustain at 22x)
 - At terminal PE of 28x: Need **9.1% EPS CAGR** → 0.76x historical EPS CAGR → 🟢 **GREEN** (but requires PE to sustain at 28x!)
 
+**OEPS Traffic Light (at Terminal P/OE = 17x, 10% hurdle, 10Y):** Need **13.6% OEPS CAGR** → ~1.13x historical CAGR → 🟡 **YELLOW**. Since the EPS-OEPS gap is only 1.6pp (≤2pp), the EPS-based and OEPS-based verdicts are consistent. No need to defer to one over the other.
+
 ### Step 5: The Verdict
 
-> **"At the current price of ₹1,408, to earn a 10% annualised return over 10 years assuming the market values the business at 20x PE at exit, the company needs to grow EPS at 12.0% CAGR. The company has historically grown EPS at ~12% CAGR. This implies the market is pricing in growth that matches the company's historical best — there is limited cushion for disappointment."**
+> **"At the current price of ₹1,408, to earn a 10% annualised return over 10 years assuming the market values the business at 20x PE at exit, the company needs to grow EPS at 12.0% CAGR (and Owner Earnings at ~13.6% CAGR at 17x terminal P/OE). The company has historically grown EPS at ~12% CAGR and Owner Earnings at a similar rate. This implies the market is pricing in growth that matches the company's historical best — there is limited cushion for disappointment. The EPS and OEPS assessments are consistent (gap ≤2pp), confirming the business is not masking capital intensity behind EPS."**
 
 > **To earn 15% returns, you need 14-15% EPS CAGR** at most terminal PE assumptions — this is ABOVE RIL's historical track record and requires acceleration that is not yet visible in the numbers.
 
@@ -665,7 +824,7 @@ To earn a **10% return over 10 years** at the current price:
 |---|---|---|---|
 | Asset / Liquidation Floor | Tangible BV ≈ ₹620/share (excl. goodwill) | ₹620 | **-56%** |
 | Trough Earnings | Worst EPS ~₹29 (FY2020) × 12x PE | ₹348 | **-75%** |
-| Conservative DCF | ₹1,074 (from Section 12) | ₹1,074 | **-24%** |
+| Conservative DCF | ₹1,074 (from Section 15) | ₹1,074 | **-24%** |
 | "Market Panic" Floor | Historical low PE ~12x × current EPS ₹61.5 | ₹738 | **-48%** |
 
 **Most probable downside floor: ₹1,000-1,100** (Conservative DCF + modest valuation compression). A 25-30% decline is realistic in a market correction.
@@ -724,7 +883,7 @@ At the **optimistic/scaling case,** asymmetry is **~2.5:1 — Decent** but requi
 > **Buffett:** *"You do things when the opportunities come along. I've had periods in my life when I've had a bundle of ideas come along, and I've had long dry spells."* RIL at ₹1,408 is not a fat pitch. It is a reasonably valued stock of a good company. Buffett would keep it on his watchlist and wait for a better price.
 
 ---
-## 14. ROE QUALITY CHECK & RETURN EXPECTATION FRAMEWORK
+## 17. ROE QUALITY CHECK & RETURN EXPECTATION FRAMEWORK
 
 ### Part A: DuPont Decomposition of ROE
 
@@ -752,7 +911,7 @@ ROE = Net Profit Margin × Asset Turnover × Equity Multiplier
 
 - **Net Profit Margin:** Has fluctuated between 7-11.5%. Currently 8.4% — mid-range. FY2021's 11.5% was inflated by the abnormally low 3% tax rate. The underlying margin trend is FLAT to slightly improving.
 
-- **Asset Turnover:** Has ranged from 0.35x to 0.57x. Currently at 0.49x (year-end basis; 0.52x on average-asset basis as used in Section 8) — the company generates only 49 paise of revenue for every rupee of assets. This is LOW and reflects the capital-intensive nature of the business. The trend is FLAT — no improvement in asset efficiency.
+- **Asset Turnover:** Has ranged from 0.35x to 0.57x. Currently at 0.49x (year-end basis; 0.52x on average-asset basis as used in Section 11) — the company generates only 49 paise of revenue for every rupee of assets. This is LOW and reflects the capital-intensive nature of the business. The trend is FLAT — no improvement in asset efficiency.
 
 - **Equity Multiplier:** Dropped dramatically from 2.59x to 1.89x after the 2020-21 equity raises (rights issue + stake sales nearly doubled equity). It has recovered to 2.31x but remains below pre-equity-raise levels. **This is the primary reason ROE has dropped from 12-13% to 8-9%** — the denominator (equity) exploded while the numerator (profit) grew only moderately.
 
@@ -833,7 +992,7 @@ ROCE (9.69%) > ROE (8.40%) in FY2025, which is the healthy pattern — it means 
 
 ---
 
-## 15. BUY ZONE DEFINITION
+## 18. BUY ZONE DEFINITION
 
 ### Price Zones Based on DCF and P/B Analysis
 
@@ -861,7 +1020,7 @@ ROCE (9.69%) > ROE (8.40%) in FY2025, which is the healthy pattern — it means 
 
 ---
 
-## 16. WOULD BUFFETT HIMSELF BUY THIS STOCK (if working with small capital)?
+## 19. WOULD BUFFETT HIMSELF BUY THIS STOCK (if working with small capital)?
 
 ### Full Buffett Checklist
 
@@ -897,7 +1056,7 @@ ROCE (9.69%) > ROE (8.40%) in FY2025, which is the healthy pattern — it means 
 
 ---
 
-## 17. RISK MATRIX
+## 20. RISK MATRIX
 
 | Risk Category | Specific Risk | Severity (1-10) | Probability (1-10) | Risk Score | Mitigation |
 |---|---|---|---|---|---|
@@ -917,7 +1076,56 @@ ROCE (9.69%) > ROE (8.40%) in FY2025, which is the healthy pattern — it means 
 
 ---
 
-## 18. TURNAROUND PROBABILITY (if applicable)
+
+## 21. REGULATORY RISKS & POLICY HEADWINDS — Industry-Specific Assessment
+
+> **Purpose:** Every business operates within a regulatory framework. Buffett pays close attention to regulatory risk because it can permanently impair economics — or strengthen moats.
+
+### The Core Issue:
+
+RIL operates across **three heavily regulated sectors**: (1) Petroleum refining & petrochemicals (O2C), regulated by MoPNG, PNGRB, and environmental norms; (2) Telecommunications (Jio), regulated by TRAI and DoT; (3) Retail, subject to FDI norms and GST framework. Each faces distinct regulatory dynamics.
+
+### Historical Regulatory Impact:
+
+| Event | Year | Nature | Impact on RIL |
+|---|---|---|---|
+| Fuel price deregulation | 2014-16 | Policy liberalisation | Positive — removed subsidy burden, improved refining margins |
+| KG-D6 gas pricing dispute | 2014-18 | Government pricing controls | Negative — depressed E&P economics for years |
+| Jio spectrum auctions | 2016-22 | Spectrum pricing | Mixed — heavy upfront CapEx but secured spectrum at reasonable prices |
+| AGR (Adjusted Gross Revenue) ruling | 2019-20 | Supreme Court ruling on telecom dues | Net positive for Jio — Jio's AGR dues were minimal vs competitors (Vodafone-Idea near bankruptcy) |
+| COVID telecom relief | 2020-21 | 4-year moratorium on spectrum dues | Positive — improved cash flows for the entire sector |
+| Windfall tax on fuel exports | 2022-23 | Surprise export duty on refined products | Negative — directly hit O2C profitability; subsequently reduced/removed |
+| 5G spectrum allocation | 2022 | Spectrum auction | Neutral — RIL acquired adequate spectrum at expected prices |
+| Telecom tariff hikes | 2023-24 | TRAI allowing floor pricing | Positive — enabled ARPU increases for Jio |
+
+### Buffett's Three-Lens Framework:
+
+**1. History as a Guide:** RIL has survived and thrived through every regulatory disruption. The windfall tax was the most severe recent shock and was absorbed within 2 quarters. The AGR ruling actually strengthened Jio's competitive position by weakening Vodafone-Idea.
+
+**2. Elasticity / Pricing Power:** Jio has oligopoly pricing power (3-player market); tariff hikes have been absorbed by customers with minimal churn. O2C has zero pricing power — commodity margins set by global supply/demand. Retail operates in a competitive market with thin margins and limited pricing power.
+
+**3. Terminal Risk Assessment:** There is no realistic scenario in which regulation permanently destroys RIL. Petroleum refining is essential infrastructure; telecom is a government-backed duopoly/oligopoly; retail has no regulatory ceiling. The terminal risk probability is negligible.
+
+### Risk Rating Table:
+
+| Risk Factor | Probability | Impact | Net Risk | Notes |
+|---|---|---|---|---|
+| Windfall tax reimposition on O2C exports | Medium | Medium | Manageable | Government has shown willingness to impose and remove; RIL can redirect to domestic market |
+| Telecom tariff regulation (price floors/ceilings) | Low | High | Manageable | TRAI has been industry-friendly; unlikely to cap tariffs given past losses |
+| Spectrum renewal pricing | Medium | Medium | Manageable | Upcoming renewals could be expensive but manageable given Jio's cash flows |
+| Environmental/carbon regulations on O2C | Medium | Medium-High | Concerning | Long-term structural risk as India tightens emissions norms; accelerates New Energy pivot |
+| FDI/competition regulation in Retail | Low | Low | Manageable | RIL's domestic ownership structure insulates it from FDI restrictions |
+| Terminal risk (product ban / nationalisation) | Very Low | Catastrophic | Negligible | Not a realistic scenario for India's largest private enterprise |
+
+### Buffett's Verdict on Regulatory Risk:
+
+**(a) Manageable and Fairly Priced** — The regulatory risks facing RIL are real but well-managed. The stock price does not appear to be pricing in excessive regulatory fear (the stock trades at a premium, not a discount). Regulatory risk is a cost of doing business for RIL, not an existential threat. The only structural concern is environmental regulation on O2C, which could impair that segment over 10-15 years — but RIL is already pivoting to New Energy to address this.
+
+> *"It's only when the tide goes out that you learn who's been swimming naked."* — Warren Buffett. RIL has been through multiple regulatory "tides" and emerged stronger each time. The regulatory moat in telecom (3-player oligopoly protected by massive spectrum costs) actually strengthens over time.
+
+---
+
+## 22. TURNAROUND PROBABILITY (if applicable)
 
 **Not directly applicable** — RIL is not under stress or in turnaround mode. It is a large, profitable company facing GROWTH DECELERATION rather than existential crisis.
 
@@ -936,7 +1144,7 @@ However, a SOFT turnaround thesis exists: **Can ROE recover from 8.4% to 12%+?**
 
 ---
 
-## 19. FINAL SCORECARD & SUMMARY
+## 23. FINAL SCORECARD & SUMMARY
 
 | Factor | Score (1-10) | Commentary |
 |---|---|---|
@@ -966,7 +1174,7 @@ However, a SOFT turnaround thesis exists: **Can ROE recover from 8.4% to 12%+?**
 
 ---
 
-## 20. TEST SIMPLICITY / NO BRAINER NATURE OF THE INVESTMENT
+## 24. TEST SIMPLICITY / NO BRAINER NATURE OF THE INVESTMENT
 
 ### Can This Thesis Be Explained to a 10-Year-Old?
 

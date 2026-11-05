@@ -1,25 +1,28 @@
 # Sacheerome Ltd (NSE SME: SACHEEROME) — Warren Buffett Analysis
 
-**Date of Analysis:** April 3, 2026  
-**Current Market Price (CMP):** ₹328  
-**Market Capitalisation:** ~₹735 Cr  
-**Shares Outstanding (Post-IPO):** ~2.24 Cr  
+**Date of Analysis:** July 12, 2026  
+**Current Market Price (CMP):** ₹335  
+**Market Capitalisation:** ~₹750 Cr  
+**Shares Outstanding (Post-IPO, Diluted):** ~2.24 Cr  
 **52-Week Range:** ₹140.50 – ₹430.65  
-**IPO Price (June 2025):** ₹102 | **Listing Price:** ₹153
+**IPO Price (June 2025):** ₹102 | **Listing Price:** ₹153  
+**Mode:** STANDARD (Non-Financial)
+
+> **Valuation Philosophy:** This analysis follows Buffett/Munger principles. EBITDA-based multiples (EV/EBITDA, Debt/EBITDA) are excluded per Buffett's 2000 Letter and Munger's characterisation. The primary metrics are **Owner Earnings** (NI + D&A − Maintenance CapEx), **EBIT** (Operating Profit minus D&A), and **P/Owner Earnings** as the primary valuation multiple. Discount rate is a flat **10%** (Buffett's opportunity-cost hurdle rate; WACC rejected).
 
 ---
 
 ## 1. THE BUSINESS — Understanding the Economic Engine
 
-Sacheerome Ltd is a **fragrance and flavour (F&F) manufacturer** — a B2B supplier of concentrated fragrances and flavours to FMCG companies across India and globally. Founded in 1992 by Mr. Manoj Arora (a third-generation entrepreneur in the F&F industry), the company creates custom formulations for personal care, home care, fabric care, fine fragrances, food & beverages, bakery, confectionery, oral care, and more. Clients include marquee FMCG names like ITC, Wipro, Raymond, Dabur, Emami, and Himalaya. The company exports to 30+ countries, with a growing presence in the Middle East and Africa.
+Sacheerome Ltd is a **fragrance and flavour (F&F) manufacturer** — a B2B supplier of concentrated fragrances and flavours to FMCG companies across India and globally. Founded in 1992 by Mr. Manoj Arora (a third-generation entrepreneur in the F&F industry), the company creates custom formulations for personal care, home care, fabric care, fine fragrances, food & beverages, bakery, confectionery, oral care, and more. Clients include marquee FMCG names like ITC, Wipro, Raymond, Dabur, Emami, and Himalaya. The company exports to 30+ countries, with a growing presence in the Middle East and Africa. FY26 revenue was ₹152 Cr (up 42% YoY), with domestic contributing ~94% and fragrances ~94% of revenue.
 
-**Would Buffett understand it?** Yes — this is essentially an **ingredient supplier with high switching costs**. Once a fragrance or flavour is formulated into a consumer product (say, a specific shampoo variant), the FMCG company rarely changes its F&F supplier for the lifecycle of that product. The formulation is custom, proprietary, and deeply embedded in the end-product's identity. This creates a **toll-bridge-like business** where Sacheerome earns a recurring stream on every unit of the FMCG product sold.
+**Would Buffett understand it?** Yes — this is an **ingredient supplier with high switching costs**. Once a fragrance or flavour is formulated into a consumer product, the FMCG company rarely changes its F&F supplier for the lifecycle of that product. The formulation is custom, proprietary, and deeply embedded in the end-product's identity. This creates a **toll-bridge-like business** where Sacheerome earns a recurring stream on every unit of the FMCG product sold.
 
 **Buffett Business Classification:** Switching-cost business with elements of a consumer franchise (brand-level stickiness through formulations). Sacheerome is NOT a commodity chemical maker — it sells custom, IP-intensive formulations, not bulk chemicals.
 
-> *Buffett: "I try to buy stock in businesses that are so wonderful that an idiot can run them. Because sooner or later, one will."* Sacheerome's business is straightforward — create proprietary fragrance/flavour formulations that become embedded in clients' products, generating recurring revenue with high retention. The founder-promoter family has 40+ years in this niche, and the business is simple enough to understand in one sitting.
+> *Buffett: "I try to buy stock in businesses that are so wonderful that an idiot can run them. Because sooner or later, one will."* Sacheerome's business is straightforward — create proprietary fragrance/flavour formulations that become embedded in clients' products, generating recurring revenue with high retention. The founder-promoter family has 40+ years in this niche. The business is simple enough to understand in one sitting.
 
-**Key Feature:** Sacheerome claims to have established India's first automated and robotic fragrance manufacturing plant (2015), with precision to 0.002 mg — a genuine quality and consistency moat in an industry where batch-to-batch consistency is critical.
+**Key Features:** India's first automated and robotic fragrance manufacturing plant (2015) with precision to 0.002 mg. New YEIDA facility (expected August 2026, total capex ~₹184 Cr) will dramatically expand capacity. Management has provided revenue guidance: ₹200 Cr (FY27), ₹250 Cr (FY28), ₹300 Cr (FY29).
 
 ---
 
@@ -27,41 +30,43 @@ Sacheerome Ltd is a **fragrance and flavour (F&F) manufacturer** — a B2B suppl
 
 *All figures in ₹ Crores unless stated otherwise. Bold marks best/worst.*
 
-| Metric | FY22 | FY23 | FY24 | FY25 | TTM |
+| Metric | FY22 | FY23 | FY24 | FY25 | FY26 |
 |---|---|---|---|---|---|
-| Revenue | 64 | 70 | 85 | 108 | **134** |
-| Revenue Growth YoY | — | 9.4% | 21.4% | **27.1%** | ~26% |
-| Operating Profit (EBITDA) | **9** | 10 | 15 | 23 | **32** |
-| EBITDA Margin | **13%** | 14% | 18% | 21% | **24%** |
-| Other Income | 0 | 0 | 1 | 1 | 2 |
-| Interest Expense | 1 | 1 | **0** | **0** | **0** |
-| Depreciation | 2 | 2 | 2 | 2 | 2 |
-| Profit Before Tax | 6 | 8 | 15 | 21 | **32** |
-| Tax Rate | 27% | **28%** | 27% | **25%** | ~25% |
-| Net Profit | **5** | 6 | 11 | 16 | **24** |
-| Net Profit Growth YoY | — | 20.0% | **83.3%** | 45.5% | ~51% |
-| Net Margin | **7.8%** | 8.6% | 12.9% | 14.8% | ~**17.9%** |
-| EPS (Adjusted, Post-Split Basis) | ₹**2.79** | ₹3.67 | ₹6.50 | ₹9.78 | ₹**12.15** |
-| Adjusted EPS Growth | — | 31.7% | **77.2%** | 50.5% | — |
+| Revenue | **64** | 70 | 85 | 108 | **152** |
+| Revenue Growth YoY | — | 9.4% | 21.4% | 27.1% | **40.7%** |
+| Operating Profit (pre-D&A, Screener) | **9** | 10 | 15 | 23 | **37** |
+| OPM % (pre-D&A, Screener) | **13%** | 14% | 18% | 21% | **24%** |
+| Depreciation & Amortisation | 2 | 2 | 2 | 2 | 2 |
+| **EBIT (OP minus D&A)** | **7** | 8 | 13 | 21 | **35** |
+| **EBIT Margin** | **10.9%** | 11.4% | 15.3% | 19.4% | **23.0%** |
+| Other Income | 0 | 0 | 1 | 1 | 4 |
+| Interest Expense | **1** | **1** | 0 | 0 | 0 |
+| Profit Before Tax | **6** | 8 | 15 | 21 | **38** |
+| Tax Rate | 27% | **28%** | 27% | **25%** | **25%** |
+| Net Income | **5** | 6 | 11 | 16 | **28** |
+| Net Income Growth YoY | — | 20.0% | **83.3%** | 45.5% | **75.0%** |
+| Net Margin | **7.8%** | 8.6% | 12.9% | 14.8% | **18.4%** |
+| EPS (Diluted, Screener) | 11.14 | 14.67 | 6.50 | 9.78 | 12.71 |
+| EPS (Adj., Post-Split Basis) | ₹**2.79** | ₹3.67 | ₹6.50 | ₹9.78 | ₹**12.71** |
+| EPS on Current Shares (2.24 Cr) | — | — | — | — | **₹12.50** |
 | Shares Outstanding (Cr) | 0.40 | 0.40 | 1.60 | 1.60 | 2.24 |
-| Dividend Payout | **0%** | **0%** | **0%** | **0%** | — |
+| Dividend Payout | 0% | 0% | 0% | 0% | 0% |
 
-**3-Year Adjusted EPS CAGR (FY22–FY25): 52.0%**  
-**3-Year Revenue CAGR: 19% (Screener) | 3-Year Compounded Profit Growth: 52% (Screener)**
+**4-Year Revenue CAGR (FY22–FY26): 24.1%** | **4-Year Adjusted EPS CAGR: 46.1%** | **Screener 3Y Sales CAGR: 29% | 3Y Profit CAGR: 68%**
 
-> **Note on EPS and Screener Data:** The EPS figures above are Screener.in's diluted EPS, which use weighted-average diluted share counts that vary by year (reflecting the mid-FY24 bonus issue and mid-FY26 IPO dilution). These EPS figures do not reconcile to simple Net Profit ÷ period-end shares for any single share count. The TTM EPS of ₹12.15 implies a weighted-average share count of ~1.98 Cr. For all valuation sections (Sections 11–15, 19–20), EPS is recalculated on the current fully-diluted post-IPO share count of 2.24 Cr, yielding ₹10.71 (= ₹24 Cr / 2.24 Cr), which gives a PE of 30.6x. Screener's "Compounded Profit Growth" of 52% uses its own methodology and matches the adjusted EPS CAGR; the NP CAGR from the table figures is 47.4% ((16/5)^(1/3)−1), which differs because the share base changed.
->
-> Additionally, all P&L line items are independently rounded to the nearest ₹ Crore on Screener.in. This means OPM% may not equal rounded OP ÷ rounded Revenue (e.g., FY22 OPM shows 13% from Screener's unrounded data, while 9/64 = 14.1%), PBT may differ by ±₹1 Cr from the sum of its components, and Tax% × PBT may not precisely yield the stated Net Profit. These are presentational artefacts of rounding, not data errors.
+> **Screener.in Data Note:** All P&L line items are independently rounded to nearest ₹ Cr. OPM% uses Screener's unrounded data and may not equal rounded OP ÷ rounded Revenue. Screener's "Operating Profit" is EBITDA-equivalent (pre-D&A). EBIT is computed as OP minus D&A throughout this analysis. For valuation sections, EPS is computed on current fully-diluted post-IPO shares of 2.24 Cr: ₹28 Cr / 2.24 Cr = ₹12.50.
+
+> **EBIT Note (per Buffett/Munger):** EBIT Margin has expanded from 10.9% (FY22) to 23.0% (FY26) — a 12 percentage point improvement, even more dramatic than the OPM expansion (13% → 24%), because depreciation has remained flat at ₹2 Cr while revenue has more than doubled. This means the business is becoming genuinely more efficient after accounting for capital consumption — exactly what EBITDA-based analysis would obscure.
 
 ### Trend Narrative
 
-This is a textbook **margin expansion story**. Revenue has grown steadily at ~19% CAGR, but net profit has grown at 52% CAGR — meaning earnings growth is massively outpacing revenue growth. EBITDA margins have expanded from 13% (FY22) to 24% (TTM), nearly doubling. Net margins have more than doubled from 7.8% to ~17.9%.
+This is a textbook **margin expansion story**. Revenue has grown at ~24% CAGR over 4 years, but net profit has compounded at ~46% — meaning earnings growth is massively outpacing revenue growth. EBIT margins have more than doubled from 10.9% to 23.0%. Net margins have expanded from 7.8% to 18.4%.
 
-The drivers are clear: (1) operating leverage as fixed costs are absorbed over a larger revenue base, (2) improved product mix toward higher-value custom formulations, (3) near-elimination of interest costs as the company became essentially debt-free, and (4) improving working capital efficiency (cash conversion cycle collapsed from 109 days to 35 days).
+The drivers: (1) operating leverage as fixed costs are absorbed over a larger revenue base, (2) improved product mix toward higher-value custom formulations, (3) elimination of interest costs (debt-free since FY23), and (4) improving working capital efficiency (cash conversion cycle from 109 to 34 days).
 
-The H1FY26 results show acceleration — OPM at 25%, net profit of ₹15 Cr in just six months (vs. ₹16 Cr for all of FY25). The business is clearly hitting a scaling inflection point.
+FY26 was exceptional — 42% revenue growth and 75% net profit growth, with management guiding ₹200 Cr revenue for FY27 (implying ~31% growth). The YEIDA plant commissioning (August 2026) will provide the capacity to support this trajectory.
 
-> *Buffett: "The best business to own is one that over an extended period can employ large amounts of incremental capital at very high rates of return."* Sacheerome is deploying capital into a new YEIDA manufacturing facility while simultaneously expanding margins — this is the ideal combination.
+> *Buffett: "The best business to own is one that over an extended period can employ large amounts of incremental capital at very high rates of return."* Sacheerome is deploying capital into YEIDA while simultaneously expanding margins — the ideal combination.
 
 ---
 
@@ -69,606 +74,689 @@ The H1FY26 results show acceleration — OPM at 25%, net profit of ₹15 Cr in j
 
 *All figures in ₹ Crores. Bold marks best/worst.*
 
-| Metric | FY22 | FY23 | FY24 | FY25 | H1FY26 |
+| Metric | FY22 | FY23 | FY24 | FY25 | FY26 |
 |---|---|---|---|---|---|
 | Equity Capital | 4 | 4 | 16 | 16 | 22 |
-| Reserves | 25 | 31 | 30 | 46 | 113 |
-| **Shareholders' Equity** | **29** | 35 | 46 | 62 | **135** |
-| Borrowings | **8** | **0** | 1 | 3 | **0** |
+| Reserves | 25 | 31 | 30 | 46 | 126 |
+| **Shareholders' Equity** | **29** | 35 | 46 | 62 | **148** |
+| Borrowings (Total Debt) | **8** | **0** | 1 | 3 | **0** |
 | Other Liabilities | 11 | 14 | 16 | 19 | 24 |
-| Total Assets | 49 | 49 | 64 | 85 | **159** |
-| Fixed Assets | 9 | 21 | 22 | 23 | 24 |
-| CWIP | 0 | 2 | 8 | 28 | **39** |
-| Investments | 0 | 0 | 0 | 0 | 2 |
-| Other Assets | 40 | 27 | 33 | 34 | 94 |
+| Total Assets | 49 | 49 | 64 | 85 | **172** |
+| Fixed Assets | 9 | 21 | 22 | 23 | 23 |
+| CWIP | 0 | 2 | 8 | 28 | **57** |
+| Other Assets (incl. Cash) | 40 | 27 | 33 | 34 | 90 |
+| Goodwill | 0 | 0 | 0 | 0 | 0 |
+| Book Value Per Share | ₹**18.1** | ₹21.9 | ₹28.8 | ₹38.8 | ₹**66.1** |
+| Tangible Book Value/Share | ₹**18.1** | ₹21.9 | ₹28.8 | ₹38.8 | ₹**66.1** |
 | Debt/Equity | **0.28** | **0.00** | 0.02 | 0.05 | **0.00** |
-| BVPS (Adjusted, Comparable) | ₹**18.1** | ₹21.9 | ₹28.8 | ₹38.8 | ₹**60.3** |
-| BVPS Growth YoY (Adjusted) | — | 20.7% | 31.3% | **34.8%** | — |
+| **Debt/EBIT** | **1.1x** | **0.0x** | 0.1x | 0.1x | **0.0x** |
+| **Net Debt/Owner Earnings** | 0.6x | **neg** | **neg** | **neg** | **neg** |
+| **Interest Coverage (EBIT/Int)** | **7.0x** | **8.0x** | n/m | n/m | n/m |
+| Current Ratio (est.) | ~2.1x | ~1.7x | ~1.8x | ~1.6x | ~3.2x |
 
-> **Screener.in Rounding Note:** All balance sheet line items are independently rounded to the nearest ₹ Crore. As a result, asset-side components may not sum exactly to Total Assets in every year (e.g., FY23: 21+2+0+27 = 50 vs. Total Assets 49; FY24: 22+8+0+33 = 63 vs. 64). These are presentational artefacts, not data errors.
+> **Note:** Net Debt is negative (net cash position) from FY23 onwards — the company has more cash/liquid assets than debt. Interest coverage is not meaningful (n/m) from FY24 as interest expense rounds to zero. Current Ratio is estimated from Other Assets / Other Liabilities. BVPS computed on post-split comparable basis (1.60 Cr shares for FY22–FY25, 2.24 Cr for FY26). TBVPS = BVPS since Goodwill = 0.
 
 ### Financial Fortress Assessment
 
 This is a **fortress balance sheet** by any standard:
 
-1. **Virtually debt-free.** Borrowings were ₹8 Cr in FY22 and have been repaid to near-zero. The company has no meaningful financial leverage risk.
+1. **Completely debt-free** as of FY26. Borrowings were ₹8 Cr in FY22 and have been fully repaid. Debt/EBIT = 0.0x.
 
-2. **Shareholders' equity has exploded** from ₹29 Cr (FY22) to ₹135 Cr (H1FY26) — driven by cumulative retained profits of ~₹48 Cr (FY23 through H1FY26: 6+11+16+15) and the IPO fresh issue proceeds (~₹58 Cr net), totalling ~₹106 Cr of equity accretion.
+2. **Shareholders' equity has surged** from ₹29 Cr (FY22) to ₹148 Cr (FY26) — driven by cumulative retained profits of ~₹61 Cr (FY23–FY26) and IPO proceeds (~₹58 Cr net).
 
-3. **CWIP of ₹39 Cr** represents the new YEIDA manufacturing facility under construction. IPO proceeds are being deployed here. This is growth capital, not maintenance — a very positive signal.
+3. **CWIP of ₹57 Cr** is the YEIDA manufacturing facility under construction. IPO proceeds are being deployed here — growth capital, not maintenance.
 
-4. **BVPS compounding at ~27% annually** on an adjusted basis — this is the engine that drives long-term shareholder wealth.
+4. **Unutilised IPO proceeds of ~₹29 Cr** (as of Mar 2026) provide additional buffer.
 
-5. **H1FY26 Other Assets jumped to ₹94 Cr** — this includes the IPO cash (₹58+ Cr net proceeds) sitting as cash/investments/receivables. The company has a war chest.
+5. **BVPS compounding at ~29% CAGR** (FY22 adj. ₹18.1 to FY26 ₹66.1 over 4 years).
 
-> *Buffett: "We will never become dependent on the kindness of strangers. Too-big-to-fail is not a fallback position at Berkshire."* Sacheerome's debt-free balance sheet with growing equity and ample cash from the IPO makes it financially resilient. This is a company that can fund its own growth.
+> *Buffett: "We will never become dependent on the kindness of strangers."* Sacheerome's debt-free balance sheet with growing equity makes it financially resilient — a company that funds its own growth without needing banks or markets.
 
 ---
 
 ## 4. CASH FLOW ANALYSIS — The Lifeblood of Valuation
 
-*All figures in ₹ Crores.*
+*All figures in ₹ Crores. FY26 cash flow not yet available on Screener.*
 
 | Metric | FY22 | FY23 | FY24 | FY25 |
 |---|---|---|---|---|
-| Cash from Operations (CFO) | 9 | **11** | 10 | **22** |
-| Cash from Investing (CFI) | -4 | **-2** | -10 | **-23** |
-| Cash from Financing (CFF) | -6 | -9 | 1 | 2 |
-| **Free Cash Flow (CFO - |CFI|)** | **5** | **9** | 0 | **-1** |
+| Operating Cash Flow (CFO) | **9** | **11** | 10 | **22** |
+| Capital Expenditures (|CFI|) | 4 | **2** | 10 | **23** |
+| **Free Cash Flow** | **5** | **9** | **0** | **-1** |
 | FCF Margin | 7.8% | **12.9%** | **0.0%** | -0.9% |
-| **CFO / Net Profit** | **1.80x** | **1.83x** | 0.91x | **1.38x** |
+| FCF Per Share (adj.) | ₹3.1 | ₹**5.6** | ₹**0.0** | -₹0.6 |
+| Stock-Based Compensation | 0 | 0 | 0 | 0 |
+| Share Repurchases | 0 | 0 | 0 | 0 |
+| Dividends Paid | 0 | 0 | 0 | 0 |
+| **CFO / Net Profit** | **1.80x** | **1.83x** | **0.91x** | **1.38x** |
 
-### Cash Flow Quality Assessment
+### Cash Flow Quality
 
-The cash flow picture tells an important story in two parts:
+CFO/NP averages ~1.5x over 4 years — reported earnings are backed by strong cash generation. FY25 CFO of ₹22 Cr against ₹16 Cr net profit demonstrates high earnings quality. FCF is temporarily depressed due to YEIDA plant investment (₹23 Cr in FY25); normalised FCF (CFO minus ~₹2 Cr maintenance capex) is ~₹20 Cr. SBC = zero. No buybacks or dividends — 100% retention.
 
-**Part 1 — Operating cash flow quality is excellent.** CFO/Net Profit averages ~1.5x over the four years, meaning reported earnings are backed by real cash generation. This is a high-quality earnings stream. The FY25 CFO of ₹22 Cr against ₹16 Cr net profit shows the business generates more cash than it reports as profit — a hallmark of well-managed working capital.
-
-**Part 2 — FCF is temporarily depressed due to growth capex.** The negative FCF in FY25 is entirely due to the YEIDA plant investment (₹23 Cr investing outflow). This is growth capex, not maintenance. The underlying free cash generation power of the business is strong — if we strip out the YEIDA investment, normalised FCF would be ~₹20 Cr (CFO ₹22 minus ~₹2 Cr maintenance capex).
-
-**Working capital efficiency is dramatically improving:** Cash conversion cycle collapsed from 109 days (FY22) to 35 days (FY25). Debtor days down from 67 to 52. Inventory days down from 113 to 63. This is a company getting leaner as it scales.
-
-> *Buffett: "We like to buy businesses. We don't like to sell them. We expect them to be there forever. And we want the managers to manage them as if they'll be there forever."* The improving working capital efficiency suggests management is managing the business for long-term operational excellence, not short-term earnings manipulation.
+> *Buffett: "We like to buy businesses... We want the managers to manage them as if they'll be there forever."* The improving working capital efficiency (CCC: 109→34 days) confirms management is running the business for long-term operational excellence.
 
 ---
 
-## 5. CAPEX QUALITY ANALYSIS — Growth vs. Maintenance CapEx
+## 5. KEY RATIOS — The Quality Scorecard
 
-| Metric | FY22 | FY23 | FY24 | FY25 |
-|---|---|---|---|---|
-| Net Profit | 5 | 6 | 11 | 16 |
-| + Depreciation & Amortisation | 2 | 2 | 2 | 2 |
-| - Estimated Maintenance CapEx | 2 | 2 | 2 | 2 |
-| **= Owner Earnings** | **5** | **6** | **11** | **16** |
-| Owner Earnings Growth | — | 20.0% | 83.3% | 45.5% |
-| Total CapEx (|CFI|) | 4 | 2 | 10 | 23 |
-| CapEx as % Revenue | 6.3% | 2.9% | 11.8% | 21.3% |
-| Growth CapEx (Total - Maintenance) | 2 | 0 | 8 | 21 |
-| Growth CapEx as % Revenue | 3.1% | 0.0% | 9.4% | 19.4% |
+### Part A: Key Ratio Table
 
-### Owner Earnings Interpretation
+*Data limited to 5 years (company was private before FY22). Bold marks best/worst.*
 
-For Sacheerome, depreciation (₹2 Cr/year) is a reasonable proxy for maintenance capex — the existing Okhla plant requires minimal reinvestment to sustain current operations. This means **Owner Earnings ≈ Net Profit**, which is ₹16 Cr for FY25 and ~₹24 Cr on a TTM basis.
+| Ratio | FY22 | FY23 | FY24 | FY25 | FY26 |
+|---|---|---|---|---|---|
+| ROCE % | — | **24%** | 36% | **39%** | 36% |
+| ROE % (avg equity) | — | **18.8%** | 27.2% | **29.6%** | 26.7% |
+| ROIC % (est.) | — | **20.0%** | 26.7% | **30.8%** | ~28% |
+| Debt/Equity | **0.28** | **0.00** | 0.02 | 0.05 | **0.00** |
+| OPM % (pre-D&A, Screener) | **13%** | 14% | 18% | 21% | **24%** |
+| **EBIT Margin %** | **10.9%** | 11.4% | 15.3% | 19.4% | **23.0%** |
+| NPM % | **7.8%** | 8.6% | 12.9% | 14.8% | **18.4%** |
+| Debtor Days | 67 | 63 | **68** | 52 | **47** |
+| Inventory Days | **113** | 100 | 85 | 63 | **47** |
+| Cash Conversion Cycle | **109** | 89 | 80 | 35 | **34** |
+| Working Capital Days | 37 | **63** | 58 | **24** | 31 |
+| Interest Coverage (EBIT/Int) | **7.0x** | **8.0x** | n/m | n/m | n/m |
+| Dividend Payout % | 0% | 0% | 0% | 0% | 0% |
 
-The surge in CapEx in FY24–FY25 is entirely growth-oriented — the new YEIDA manufacturing facility (₹56.5 Cr total planned, funded by IPO). This plant will significantly expand production capacity from 7.6 lakh kg to potentially 2x+ that level. Once commissioned (expected Dec 2026), this growth capex converts into revenue-generating capacity, and capex intensity will drop back to the low-single-digit range.
+### Part B: Buffett's Quality Checklist
 
-> *Buffett on Owner Earnings: "If we think about what is an owner of a business — what are 'owner's earnings'? Owner's earnings represent the cash that can be extracted from a business without impairing its earnings power."* Sacheerome's owner earnings are clean and growing — the business throws off real cash that the owner could take out without harming the franchise. The temporary capex spike is a CHOICE to reinvest for growth, not a necessity to maintain the moat.
-
----
-
-## 6. RETURN ON CAPITAL — The Buffett Quality Test
-
-| Metric | FY23 | FY24 | FY25 |
+| Criterion | Benchmark | Company Score | Verdict |
 |---|---|---|---|
-| **ROE** | 18.8% | 27.2% | **29.6%** |
-| **ROA** | 12.2% | 19.5% | **21.5%** |
-| **ROCE (Screener)** | 24% | 36% | **39%** |
-| **ROIC (est.)** | 20.0% | 26.7% | **30.8%** |
+| ROE > 15% consistently | >15% | 25.6% (4Y avg, rising) | ✅ PASS |
+| ROCE > 15% | >15% | 24–39% range | ✅ PASS |
+| Debt/Equity < 0.5 | <0.5 | 0.00 (debt-free) | ✅ PASS |
+| Consistent profit growth | Growing | 68% CAGR (3Y Screener) | ✅ PASS |
+| Sales growth | Growing | 29% CAGR (3Y Screener) | ✅ PASS |
+| Positive Free Cash Flow | Positive | Positive ex-growth capex; ₹20 Cr normalised | ✅ PASS |
+| Promoter/Insider holding | Aligned | 71.54% — high skin in game | ✅ PASS |
+| Dividend payout | Paying | 0% — retained for growth at 27%+ ROE | ⚠️ Justified |
+| EBIT Margin stability | Stable/expanding | 10.9% → 23.0% — expanding dramatically | ✅ PASS |
+| Moat / Pricing Power | Identifiable | Switching costs + 10,000+ formulation library | ✅ PASS |
+| ROIC > 15% | >15% | ~28% (FY26 est.) | ✅ PASS |
+| Earnings yield | Reasonable | 3.7% (₹12.50/₹335) | ⚠️ Moderate |
 
-### Quality Assessment
+> **Note on ROIC:** Buffett evaluates returns on incremental invested capital intuitively from business economics rather than formulaic ROIC, which can be distorted by accounting choices. The Owner Earnings framework in Section 8 captures this more honestly.
 
-These are **exceptional returns on capital**, and the trend is powerfully upward:
+> *"The key to investing is not assessing how much an industry is going to affect society, or how much it will grow, but rather determining the competitive advantage of any given company and, above all, the durability of that advantage."* — Warren Buffett
 
-- **ROE of 29.6%** in FY25 — with virtually no debt. This means ROE is driven entirely by high ROA (21.5%), not leverage. This is the QUALITY signal Buffett looks for.
-- **ROA of 21.5%** — extraordinarily high for a manufacturing business. This means every rupee of assets generates over 21 paisa of profit.
-- **ROCE of 39%** — far above any reasonable cost of capital. Capital deployed in this business earns returns 3-4x the hurdle rate.
-- **ROIC of 30.8%** — the business is reinvesting at extremely high incremental returns.
-
-The rising trajectory is critical — returns are NOT declining as the company scales. They are increasing, which suggests the moat is widening, not eroding.
-
-### DuPont Decomposition (using averages)
-
-| Year | Net Profit Margin | Asset Turnover | Equity Multiplier | ROE (Product) |
-|---|---|---|---|---|
-| FY23 | 8.6% | 1.43x | 1.53x | 18.8% |
-| FY24 | 12.9% | 1.50x | 1.40x | 27.2% |
-| FY25 | 14.8% | 1.45x | 1.38x | 29.6% |
-
-**Critical Insight:** ROE is rising even as leverage (equity multiplier) is FALLING. This is the gold standard — ROE improvement is being driven entirely by margin expansion (pricing power, operating leverage) and sustained asset efficiency, NOT by adding debt. The equity multiplier has declined from 1.53x to 1.38x while ROE has increased from 18.8% to 29.6%. This is a business getting genuinely better, not a financial engineering trick.
-
-> *Buffett: "The best businesses by far for owners continue to be those that have high returns on capital and that require little capital to grow."* Sacheerome earns 30%+ ROIC, needs minimal maintenance capex, and is compounding equity at ~27% annually. This is precisely the type of economic engine Buffett prizes.
+**Ratio-to-Moat Connection:** The consistently high ROCE (24–39%) signals genuine pricing power — Sacheerome is not a commodity supplier. The dramatically improving EBIT margins (10.9% → 23.0%) confirm operating leverage is real. The collapsing CCC (109 → 34 days) shows the business is becoming more capital-efficient as it scales. These ratios collectively paint a picture of a widening moat, not an eroding one.
 
 ---
 
-## 7. COMPETITIVE POSITION & MOAT ANALYSIS
+## 6. QUARTERLY TREND ANALYSIS — Recent Momentum
 
-### Industry Structure
+*Half-yearly data from Screener (company reports semi-annually, not quarterly).*
 
-The Indian F&F industry is estimated at ₹4,500–5,000+ Cr (flavours alone) and growing at 6–7% CAGR. It is **oligopolistic at the top** — global giants Givaudan, Firmenich (now dsm-firmenich), IFF, and Symrise collectively hold ~60% of the Indian market. The largest domestic player is S.H. Kelkar (Keva) with ~10–12% market share domestically (~20% in fragrances). Sacheerome is a mid-tier domestic player with ~₹108 Cr revenue (FY25), growing rapidly but still small relative to the market.
+| Metric | H1FY25 | H2FY25 | H1FY26 | H2FY26 |
+|---|---|---|---|---|
+| Sales | **50** | 57 | **77** | 76 |
+| YoY Growth % | — | — | **54.0%** | **33.3%** |
+| Operating Profit (pre-D&A) | **10** | 13 | **19** | 17 |
+| OPM % (pre-D&A) | **19%** | 22% | **25%** | 23% |
+| Depreciation | 1 | 1 | 1 | 1 |
+| **EBIT** | **9** | 12 | **18** | 16 |
+| **EBIT Margin** | **18.0%** | 21.1% | **23.4%** | 21.1% |
+| Net Profit | **7** | 9 | **15** | 14 |
+| NPM % | **14.0%** | 15.8% | **19.5%** | 18.4% |
+| EPS (₹) | **4.32** | 5.47 | **6.68** | 6.03 |
 
-### Moat Assessment
+### Key Observations
+
+1. **Revenue Trajectory:** Revenue surged 54% YoY in H1FY26, moderating to 33% in H2FY26. This moderation is healthy — H1FY26 had a low base effect. Full-year FY26 revenue growth of 42% is strong. Sequential sales were flat H1→H2 (₹77 → ₹76 Cr), suggesting some seasonality.
+
+2. **Margin Trend:** EBIT Margin peaked at 23.4% in H1FY26 and moderated to 21.1% in H2FY26. OPM showed the same pattern (25% → 23%). This slight moderation could reflect product mix, seasonal variation, or raw material cost pressures. Watch H1FY27 to determine if this is a trend reversal or a one-half blip.
+
+3. **Normalised Half-Yearly EPS Run-Rate:** Average H2FY26 EPS of ₹6.03, annualised = ~₹12.06. FY26 actual EPS = ₹12.71 (Screener) / ₹12.50 (on current shares). The run-rate is consistent with full-year results.
+
+4. **Red Flags / Positive Surprises:** No red flags. H1FY26 was a positive surprise (19% NPM, highest ever). H2FY26 was solid but not as spectacular — normal mean reversion after a blockbuster H1.
+
+> *"In the business world, the rearview mirror is always clearer than the windshield."* — Warren Buffett
+
+**Assessment: Accelerating / Cruising.** The business has clearly shifted to a higher gear — FY26 growth of 42% revenue and 75% profit demonstrates acceleration. H2FY26 moderation is minor and doesn't change the trajectory. With YEIDA capacity coming online in August 2026 and ₹200 Cr FY27 revenue guidance, the acceleration phase is intact.
+
+---
+
+## 7. SHAREHOLDING PATTERN — Who Owns the Company?
+
+| Holder | Jun 2025 | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|---|
+| Promoters / Insiders | 71.54% | 71.54% | 71.54% | → Steady |
+| FIIs / FPIs | 1.46% | 0.31% | 0.19% | ↓ Declining |
+| DIIs (MFs + Insurance) | 12.81% | 6.28% | 6.27% | ↓ Declining |
+| Public / Retail | 14.19% | 21.88% | 22.00% | ↑ Rising |
+| No. of Shareholders | 2,448 | 1,141 | 1,158 | ↓ then → |
+
+### Analysis
+
+1. **Promoter Holding:** Rock-steady at 71.54% across all 3 quarters since listing. No pledging. Very strong skin in the game — the Arora family holds nearly three-quarters of the company. This is the alignment Buffett seeks.
+
+2. **FII / FPI Trend:** Declining sharply from 1.46% → 0.19%. Foreign institutional interest has essentially evaporated. For an SME-listed company with limited liquidity, this is not alarming — FIIs rarely maintain significant positions in micro-caps. The magnitude is tiny (~₹2 Cr of selling).
+
+3. **DII Trend:** Declined from 12.81% → 6.27%. This is significant — domestic mutual funds and insurance companies that came in at/post-IPO have exited roughly half their position. Possible reasons: IPO anchor allocation period expiry, profit booking after the stock's 3x rally from IPO price, or fund-level mandate constraints on SME holdings.
+
+4. **Retail / Public Trend:** Rising from 14.19% → 22.00%. Retail investors are accumulating what institutions are selling. The shareholder count dropped from 2,448 → 1,158 (consolidation — fewer but larger retail holders).
+
+5. **Contrarian Signal:** FIIs and DIIs selling while retail accumulates at elevated valuations is typically a caution signal — it could indicate retail enthusiasm at rich valuations. However, the total institutional selling is small in absolute terms for this micro-cap.
+
+> *"Be fearful when others are greedy, and greedy when others are fearful."* — Warren Buffett
+
+**Signal:** Institutional money has been net exiting since listing. This is not necessarily bearish for a micro-cap (FIIs have mandate limits), but it removes one demand pillar. The stock's appreciation has been driven by retail interest and fundamental delivery, not institutional sponsorship. For a long-term value investor, the best entry will come when retail sentiment also turns cautious — likely during a broader market correction.
+
+---
+
+## 8. CAPEX QUALITY ANALYSIS — Growth vs. Maintenance CapEx
+
+| Metric | FY22 | FY23 | FY24 | FY25 | FY26 |
+|---|---|---|---|---|---|
+| Net Income | 5 | 6 | 11 | 16 | 28 |
+| + Depreciation & Amortisation | 2 | 2 | 2 | 2 | 2 |
+| − Estimated Maintenance CapEx | 2 | 2 | 2 | 2 | 2 |
+| **= Owner Earnings** | **5** | **6** | **11** | **16** | **28** |
+| Owner Earnings Per Share (OEPS, current shares) | — | — | — | — | **₹12.50** |
+| Total CapEx (|CFI|) | 4 | 2 | 10 | 23 | ~40 |
+| CapEx as % Revenue | 6.3% | 2.9% | 11.8% | 21.3% | ~26% |
+| Growth CapEx (Total − Maintenance) | 2 | 0 | 8 | 21 | ~38 |
+
+**Maintenance CapEx Justification:** Sacheerome's existing Okhla plant has been operational since 2015 with D&A running at a steady ₹2 Cr/year. The plant is automated/robotic with low physical wear. The fixed asset base (ex-CWIP) has been stable at ₹22–23 Cr for FY24–FY26, confirming minimal maintenance spending is needed. Maintenance CapEx ≈ D&A (₹2 Cr) is appropriate for this asset-light formulation business. All FY24–FY26 capex above ₹2 Cr is YEIDA growth investment.
+
+**Owner Earnings = Net Profit** for this company, since D&A perfectly offsets maintenance CapEx. OE of ₹28 Cr (FY26) = ₹12.50 per share on 2.24 Cr shares. **This is the figure used for DCF in Section 15.**
+
+**SBC Materiality Gate:** SBC = ₹0. No stock-based compensation programmes exist. No buyback programme. Therefore the Base Owner Earnings formula is sufficient (no dilution adjustment needed). This choice is explicitly stated per template requirements.
+
+> *Buffett on Owner Earnings: "Owner's earnings represent the cash that can be extracted from a business without impairing its earnings power."* Sacheerome's OE are clean, growing at ~46% CAGR, and backed by strong CFO. The temporary capex spike is a CHOICE to invest for growth.
+
+---
+
+## 9. RETURN ON CAPITAL — The Buffett Quality Test
+
+| Metric | FY23 | FY24 | FY25 | FY26 |
+|---|---|---|---|---|
+| **ROCE** (Screener) | **24%** | 36% | **39%** | 36% |
+| **ROE** (avg equity) | **18.8%** | 27.2% | **29.6%** | 26.7% |
+| **ROA** (avg assets) | **12.2%** | 19.5% | **21.5%** | 21.8% |
+| **ROIC** (est.) | **20.0%** | 26.7% | **30.8%** | ~28% |
+
+### DuPont Decomposition
+
+| Year | Net Profit Margin | Asset Turnover | Equity Multiplier | ROE (Product) | Reported ROE |
+|---|---|---|---|---|---|
+| FY23 | 8.6% | 1.43x | 1.53x | 18.8% | 18.8% |
+| FY24 | 12.9% | 1.50x | 1.40x | 27.2% | 27.2% |
+| FY25 | 14.8% | 1.45x | 1.38x | 29.6% | 29.6% |
+| FY26 | 18.4% | 1.18x | 1.37x | 29.8% | 26.7% |
+
+> **FY26 DuPont Note:** Asset Turnover fell to 1.18x because total assets jumped to ₹172 Cr (YEIDA CWIP + IPO cash) while revenue was ₹152 Cr. Once the YEIDA plant converts from CWIP to revenue-generating capacity, asset turnover will normalise. The ROE product (29.8%) slightly exceeds reported ROE (26.7%) due to rounding and the dilutive effect of IPO equity raised mid-year.
+
+**Quality Verdict:** ROE is driven by rising net margins (8.6% → 18.4%) while leverage is FALLING (EM 1.53 → 1.37). This is the gold standard — genuinely improving business quality, not financial engineering.
+
+**ROCE vs. ROE:** ROCE (36%) > ROE (26.7%). The gap is explained by taxes — ROCE is pre-tax, ROE is post-tax. Pre-tax business engine is even more powerful than after-tax returns suggest. This is the healthy pattern.
+
+> *Buffett: "The best businesses by far for owners continue to be those that have high returns on capital and that require little capital to grow."* Sacheerome earns ~28% ROIC, needs ₹2 Cr/year maintenance capex, and compounds equity at ~27%. Precisely the economic engine Buffett prizes.
+
+---
+
+## 10. COMPETITIVE POSITION & MOAT ANALYSIS
 
 **Moat Type: Switching Costs + Niche Expertise (Moderate-to-Strong)**
 
-1. **Switching Costs (Strong):** Once a fragrance or flavour is formulated into a consumer product, the FMCG client rarely switches suppliers during the product's lifecycle. The formulation is proprietary, approved through regulatory testing (IFRA, FSSAI, FDA), and the consumer's perception of the brand is tied to that specific scent/taste. Switching costs are real and meaningful.
+Once a fragrance/flavour is formulated into a consumer product, the FMCG client rarely switches suppliers during the product's lifecycle. The formulation is proprietary, approved through regulatory testing (IFRA, FSSAI, FDA), and tied to the consumer's brand perception. This creates real, meaningful switching costs.
 
-2. **R&D & Formulation Library (Strong):** Sacheerome maintains a library of 10,000+ formulations — this is decades of accumulated IP. Each formulation represents a proprietary recipe that cannot be easily replicated. The company employs 24 perfumers/flavourists and 10 evaluators — highly specialised personnel.
+Sacheerome maintains a library of **10,000+ formulations** — decades of accumulated IP. The company employs 24 perfumers/flavourists and 10 evaluators. India's first robotic fragrance plant (0.002 mg precision) creates a quality moat smaller competitors cannot easily replicate.
 
-3. **Manufacturing Precision (Moderate):** India's first robotic/automated fragrance plant with 0.002 mg precision — this consistency is critical for FMCG clients who demand batch-to-batch uniformity. Difficult for smaller competitors to replicate without significant capital investment.
+**Key Competitors:**
 
-4. **Client Relationships (Strong):** Serving ITC, Wipro, Raymond, Dabur, Emami, Himalaya — established relationships with blue-chip FMCG companies. Revenue concentration risk exists (top 5 clients contribute a significant share), but the stickiness is high.
+| Competitor | Revenue (Approx.) | Threat Level |
+|---|---|---|
+| S.H. Kelkar (Keva) | ~₹2,000+ Cr | Manageable — different client segments |
+| Givaudan / IFF / Symrise (India) | Large (MNC subs.) | Manageable — focus on premium MNCs |
+| Oriental Aromatics | ~₹1,200+ Cr | Low — different value chain (aroma chemicals) |
+| Smaller domestic players | Various | Low — Sacheerome has scale + automation advantage |
 
-5. **Brand/Reputation (Moderate):** Third-generation family business with 40+ years in the industry. Well-known within the B2B F&F community. Not a consumer brand, but a respected B2B supplier brand.
+**Susceptibility to Change:**
 
-### Key Competitors
+> *Buffett: "We do not get enthused about change... we're looking for the absence of change."*
 
-| Competitor | Revenue (Approx.) | Moat Strength | Threat Level |
-|---|---|---|---|
-| S.H. Kelkar (Keva) | ~₹2,000+ Cr | Strong (domestic leader, 20% share) | Manageable — different client segments |
-| Givaudan (India) | Large (MNC subsidiary) | Very Strong (global R&D, scale) | Manageable — focuses on premium MNCs |
-| IFF India | Large (MNC subsidiary) | Very Strong | Manageable — minimal overlap |
-| Symrise India | Large (MNC subsidiary) | Very Strong | Manageable — minimal overlap |
-| Oriental Aromatics | ~₹1,200+ Cr | Moderate (aroma chemicals, not formulations) | Low — different value chain position |
-| Smaller domestic players | Various | Weak | Low — Sacheerome has scale and automation advantage |
+The F&F industry is remarkably **resistant to disruption**. AI cannot replace a perfumer's nose. E-commerce doesn't disrupt B2B ingredient supply chains. The industry has looked essentially the same for 30+ years. There is no foreseeable technology that threatens how fragrances and flavours are created, manufactured, and supplied.
 
-### Susceptibility to Change
-
-Buffett: *"We do not get enthused about change, with a few exceptions, as a way to make a lot of money. We're looking for the absence of change."*
-
-The fragrance and flavour industry is remarkably **resistant to disruption**. The basic economics have not changed in decades — FMCG companies need custom formulations, they need consistency, they need regulatory compliance, and they need trusted suppliers. AI cannot replace a perfumer's nose. E-commerce doesn't disrupt B2B ingredient supply chains. Technology augments but doesn't replace human sensory expertise.
-
-The industry has looked essentially the same for 30+ years: a few large global players, a handful of domestic champions, and a long tail of small formulators. There is no foreseeable technology or business model that threatens to fundamentally change how fragrances and flavours are created, manufactured, and supplied.
-
-**Verdict:** The moat is **moderate-to-strong** and **stable-to-widening**. The switching costs are real, the R&D library is deepening, and the manufacturing capability (robotics, automation) creates a cost and quality advantage that smaller competitors cannot easily match. The main competitive risk is from MNC F&F giants moving downmarket — but the domestic FMCG segment is cost-sensitive and prefers domestic suppliers who understand Indian consumer preferences.
+**Verdict:** Moat is **moderate-to-strong** and **stable-to-widening**. The main risk is MNC F&F giants moving downmarket, but domestic FMCG companies prefer domestic suppliers who understand Indian consumer preferences and offer cost advantages.
 
 ---
 
-## 8. SCALABILITY CHECK — Can This Business Scale and Is It Scaling?
+## 11. SCALABILITY CHECK — Can This Business Scale and Is It Scaling?
 
-### Part A: Unit Economics of Scaling
+### Part A: Profit Scalability (EBIT-Based)
 
-**Revenue Scalability:**
+| Year | Revenue | Rev Growth | EBIT | EBIT Growth | EBIT Margin | Incremental EBIT Margin |
+|---|---|---|---|---|---|---|
+| FY22 | 64 | — | 7 | — | 10.9% | — |
+| FY23 | 70 | 9.4% | 8 | 14.3% | 11.4% | 16.7% |
+| FY24 | 85 | 21.4% | 13 | 62.5% | 15.3% | **33.3%** |
+| FY25 | 108 | 27.1% | 21 | 61.5% | 19.4% | **34.8%** |
+| FY26 | 152 | 40.7% | 35 | 66.7% | 23.0% | **31.8%** |
 
-| Factor | Assessment | Signal |
-|---|---|---|
-| Marginal cost structure | Raw material intensive but formulation is IP-based — higher-value formulations have better unit economics | Moderately Favourable |
-| Pricing power at scale | Client stickiness allows price increases; custom formulations are not commodities | Favourable |
-| Distribution leverage | Same R&D and sales team can serve more clients and geographies | Favourable |
-| Geographic replicability | Exports growing (doubled from ₹4 to ₹8 Cr FY24–FY25); model replicable | Favourable |
-| CAC trend | Established relationships reduce acquisition cost for new products within existing clients | Favourable |
-
-**Profit Scalability:**
-
-| Year | Revenue | Rev Growth | Op. Profit | OP Growth | Net Profit | NP Growth | Incremental Op Margin |
-|---|---|---|---|---|---|---|---|
-| FY22 | 64 | — | 9 | — | 5 | — | — |
-| FY23 | 70 | 9.4% | 10 | 11.1% | 6 | 20.0% | 16.7% (1/6) |
-| FY24 | 85 | 21.4% | 15 | 50.0% | 11 | 83.3% | **33.3%** (5/15) |
-| FY25 | 108 | 27.1% | 23 | 53.3% | 16 | 45.5% | **34.8%** (8/23) |
-
-**Incremental Operating Margins of 33–35%** vs. current OPM of 21–24% — this is a **scaling beautifully** signal. Each new rupee of revenue is significantly more profitable than the existing revenue base. Operating leverage is kicking in hard.
+> *Incremental EBIT Margin = ΔEBIT / ΔRevenue. Uses EBIT (after D&A), not pre-D&A Operating Profit. Incremental EBIT Margins of 32–35% vs. current EBIT margin of 23% = **elite scaling**. Each new rupee of revenue is significantly more profitable than the existing base.*
 
 **Capital Scalability:**
 
-| Metric | FY22 | FY23 | FY24 | FY25 | Trend |
-|---|---|---|---|---|---|
-| CapEx as % Revenue | 6.3% | 2.9% | 11.8% | 21.3% | Spiking (YEIDA investment) — temporary |
-| Revenue/CapEx | 16.0x | 35.0x | 8.5x | 4.7x | Temporarily depressed by growth capex |
-| Working Capital Days | 37 | 63 | 58 | 24 | **Net improving** (spiked FY23, then sharply declined) |
-| Asset Turnover | — | 1.43x | 1.50x | 1.45x | Stable/high |
-
-Once the YEIDA plant is commissioned and capex normalises, capital scalability metrics will snap back sharply.
+| Metric | FY22 | FY23 | FY24 | FY25 | FY26 | Trend |
+|---|---|---|---|---|---|---|
+| CapEx as % Revenue | 6.3% | 2.9% | 11.8% | 21.3% | ~26% | Spiking (YEIDA) — temporary |
+| Working Capital Days | 37 | 63 | 58 | 24 | 31 | Net improving (spiked FY23, then declined) |
+| Asset Turnover | — | 1.43x | 1.50x | 1.45x | 1.18x | Temporarily depressed (YEIDA CWIP in assets) |
 
 ### Part B: Scaling Runway
 
-**Total Addressable Market (TAM):** The Indian F&F market is ₹4,500–5,000+ Cr (flavours alone) growing at 6–7% CAGR. Including fragrances, the total Indian F&F market is likely ₹8,000–10,000+ Cr.
+**TAM:** Indian F&F market ₹8,000–10,000+ Cr. Sacheerome revenue: ₹152 Cr. Market share: ~1.5–2%. **Runway: ~50–65x.**
 
-**Sacheerome's Current Revenue:** ₹108 Cr (FY25).
-
-**Market Share:** ~1–2%.
-
-**Runway Multiple:** ~75–100x. This is enormous runway.
-
-**S-Curve Position: Early Scaling / Inflection Point.**
-
-Sacheerome has proven its model, established blue-chip clients, achieved healthy margins, and is now investing in capacity expansion (YEIDA) to scale production. Revenue is accelerating (9% → 21% → 27% growth), margins are expanding, and the new plant will 2x+ capacity. This is the **inflection point** — the sweet spot Buffett identified when he bought Coca-Cola in 1988.
+**S-Curve Position: Inflection Point / Scaling Phase.** Revenue is accelerating (9% → 21% → 27% → 41%), margins are expanding, YEIDA will 2x+ capacity, and management guides ₹300 Cr revenue by FY29 (2x from current). This is the sweet spot.
 
 ### Part C: Scaling Verdict
 
 | Dimension | Score (1–10) | Evidence |
 |---|---|---|
-| Revenue scalability | 8 | Custom formulations with recurring revenue; growing export opportunity |
-| Profit scalability | **9** | Incremental margins 33–35% vs. current 21–24%; dramatic operating leverage |
-| Capital scalability | 7 | Light maintenance capex; YEIDA plant is a one-time step-up |
-| Scaling runway | **9** | 1–2% market share in ₹8,000+ Cr market; massive whitespace |
-| S-Curve position | **8** | Inflection point — model proven, capacity expanding, growth accelerating |
+| Revenue scalability | 8 | Custom formulations with recurring revenue; expanding exports |
+| Profit scalability (EBIT-based) | **9** | Incremental EBIT margins 32–35% vs. current 23% |
+| Capital scalability | 7 | Light maintenance capex; YEIDA is one-time step-up |
+| Scaling runway | **9** | ~2% market share in ₹8,000+ Cr market |
+| S-Curve position | **8** | Inflection — model proven, capacity expanding |
 | **Overall Scalability** | **8.2/10** | **Strong Scaler** |
 
-> *Buffett on Coca-Cola: "I should have bought it much earlier. The facts were on the table."* The facts at Sacheerome are on the table too — a proven niche player at the inflection of scaling, with 1% market share and massive runway.
+> *Buffett: "Time is the friend of the wonderful business, the enemy of the mediocre."*
 
 ---
 
-## 9. MANAGEMENT QUALITY & BUFFETT'S $1 TEST
+## 12. MANAGEMENT QUALITY & BUFFETT'S $1 TEST
 
-### Buffett's $1 Test
+### $1 Test
 
-Since Sacheerome was a private company until June 2025, we use book value as a proxy for value creation:
+| Period | Retained Earnings | BV Change | Ratio |
+|---|---|---|---|
+| Pre-IPO (FY22-end → FY25-end) | ₹33 Cr (6+11+16) | ₹33 Cr (62−29) | **₹1.00** |
+| Post-IPO (Jun 2025 → Jul 2026) | ~₹28 Cr (FY26 NP) | MktCap change: ₹750 − ₹229 (IPO) = +₹521 Cr | **₹18.6** per ₹1 |
 
-| Metric | FY22-end → FY25-end |
-|---|---|
-| Equity at FY22-end (base) | ₹29 Cr |
-| Retained Earnings FY23–FY25 (no dividends paid) | ₹33 Cr (6+11+16) |
-| Equity at FY25-end | ₹62 Cr |
-| Book Value Change (62 − 29) | ₹33 Cr |
-| **BV Created per ₹1 Retained** | **₹1.00** |
+Pre-IPO, every ₹1 retained created exactly ₹1 of book value — a clean pass. Post-IPO, the market has created ₹18.6 of value per ₹1 retained, though this short-period ratio is amplified by the IPO-to-current re-rating and should normalise over time.
 
-Every rupee retained by management was converted into exactly ₹1 of book value — a clean pass of the $1 test. With zero dividends, zero equity transactions (pre-IPO), and no goodwill write-offs, retained earnings flow directly into equity, and the math confirms this perfectly. Post-IPO, the story is even more compelling: IPO raised ~₹58 Cr net at ₹102/share, and the stock now trades at ₹328 — shareholders who invested at IPO have seen 3.2x returns in ~9 months. Management has clearly created value.
+**Management Assessment:**
+- **Promoter holding: 71.54%** — exceptional skin in the game.
+- **Founder-led:** Mr. Manoj Arora (MD & Chief Perfumer) — 40+ years of industry experience.
+- **SBC: Zero** — management is not enriching itself at shareholders' expense.
+- **Capital allocation:** Debt eliminated, IPO proceeds deployed into YEIDA, 100% retention at 27%+ ROE.
 
-### Capital Allocation
-
-- **No dividends** — 100% retention. Appropriate for a growth-stage company reinvesting at 30% ROIC.
-- **IPO proceeds being deployed** into YEIDA manufacturing facility — sensible and growth-oriented.
-- **Debt reduction** from ₹8 Cr to near-zero — disciplined.
-- **No dilutive equity raises** before the IPO (the stock split/bonus in FY24 was not dilutive — it increased share count but not equity capital beyond retained earnings).
-
-### Management Assessment
-
-- **Promoter holding: 71.54%** — very meaningful skin in the game.
-- **Founder-led:** Mr. Manoj Arora (MD & Chief Perfumer) is hands-on with 40+ years of industry experience. His son Dhruv Arora handles business development. This is a family that lives and breathes the business.
-- **SBC:** No stock-based compensation programs reported — management is not enriching itself at shareholders' expense.
-- **Transparency:** The company went through the IPO process with full disclosure; RHP data matches Screener financials.
-- **Employee count:** 158 as of FY25 — lean operations.
-
-> *Buffett: "In evaluating people, you look for three qualities: integrity, intelligence, and energy. And if they don't have the first, the other two will kill you."* The Arora family's 40+ year track record in a niche industry, combined with 71.5% promoter holding and zero SBC, suggests aligned incentives.
+> *Buffett: "We look for three things: intelligence, energy, and integrity. And if they don't have the last one, the first two will kill you."* The Arora family's track record, skin in the game, and zero SBC suggest strong alignment.
 
 ---
 
-## 10. OPERATING METRICS — Industry-Specific KPIs
+## 13. OPERATING METRICS — Industry-Specific KPIs
 
-| Metric | FY22 | FY23 | FY24 | FY25 |
-|---|---|---|---|---|
-| Debtor Days | 67 | 63 | 68 | **52** |
-| Inventory Days | 113 | 100 | 85 | **63** |
-| Days Payable | 71 | 73 | 73 | **80** |
-| Cash Conversion Cycle | **109** | 89 | 80 | **35** |
-| Working Capital Days | 37 | 63 | 58 | **24** |
-| Installed Capacity (kg) | — | Available | Available | 7,60,000 |
-| Employee Count | — | — | — | 158 |
-| Revenue/Employee (₹ Lakh) | — | — | — | ~68 |
-| Export Revenue (₹ Cr) | — | — | ~4.3 | ~8.2 |
-| Export Growth | — | — | — | ~91% |
-| Formulation Library | 10,000+ proprietary formulations | | | |
-| Clients Served | 30+ countries, blue-chip FMCG companies | | | |
-
-### Operational Fundamentals — Decisively Improving
-
-The cash conversion cycle improvement from 109 days to 35 days is stunning. This means the company is collecting faster, holding less inventory, and negotiating better payment terms with suppliers — all simultaneously. This kind of working capital improvement in a manufacturing business is a sign of genuine operational excellence.
-
-Exports nearly doubling (₹4.3 to ₹8.2 Cr) shows the international opportunity is real and accelerating. At ~8% of revenue, exports have significant room to grow.
-
----
-
-## 11. VALUATION ANALYSIS — The Price You Pay Determines Your Return
-
-| Metric | FY23 | FY24 | FY25 | TTM / Current |
-|---|---|---|---|---|
-| PE Ratio | — | — | — | **30.6x** (on 2.24 Cr shares) |
-| P/B Ratio | — | — | — | **5.4x** |
-| EV/EBITDA | — | — | — | **23.0x** |
-| P/Sales | — | — | — | **5.5x** |
-| Earnings Yield | — | — | — | 3.3% |
-| FCF Yield (Normalised) | — | — | — | 2.7% |
-| P/Owner Earnings | — | — | — | ~30.6x |
-
-*Note: Historical multiples are not available because the company was private until June 2025.*
-
-### Valuation Context
-
-At ₹328 and a PE of 30.6x on TTM earnings, Sacheerome is **not cheap** on an absolute basis. However, for a company growing earnings at 50%+ CAGR with a clean balance sheet and 30% ROIC, a PE of 30x is not unreasonable. The PEG ratio is approximately 0.6x (30.6 / 52), which suggests the stock is **attractively priced relative to its growth rate**.
-
-The P/B of 5.4x for a business earning 30% ROE is justified by the Gordon Growth Model:
-
-**Fair P/B = (ROE - g) / (CoE - g)**  
-Where ROE = 27%, g = ROE × Retention = 27% × 1.0 = 27%, CoE = 12%  
-Fair P/B = (0.27 − 0.27) / (0.12 − 0.27) = 0 / (−0.15) = **0**
-
-This result is economically meaningless — the Gordon Growth / residual income model fundamentally requires dividends, and with 100% retention it produces P/B = 0, which clearly doesn't reflect reality. The model simply does not apply to zero-dividend, 100%-retention companies. The correct interpretation is that when a business reinvests ALL earnings at 27% ROE (far above the 12% cost of equity), the compounding effect is so powerful that the theoretical fair value expands without bound — the market is justified in paying a significant premium to book value for a business that compounds equity at 27% while investors require only 12%.
-
-Compared to S.H. Kelkar (PE ~30–40x, lower growth), Sacheerome's valuation appears fair. Compared to global F&F players (Givaudan trades at 30–40x PE with single-digit growth), Sacheerome offers dramatically higher growth at a comparable multiple.
-
----
-
-## 12. INTRINSIC VALUE & MARGIN OF SAFETY
-
-### DCF Valuation (Owner Earnings Based)
-
-**Starting Owner Earnings (TTM):** ₹24 Cr  
-**Discount Rate:** 12% (small-cap premium)  
-
-| Scenario | Growth Y1–5 | Growth Y6–10 | Terminal Growth | IV/Share | MoS at ₹328 |
+| Metric | FY22 | FY23 | FY24 | FY25 | FY26 |
 |---|---|---|---|---|---|
-| **Conservative** | 15% | 10% | 4% | **₹261** | **-25.6%** (overvalued) |
-| **Base** | 20% | 15% | 4% | **₹373** | **+12.0%** |
-| **Optimistic** | 25% | 18% | 5% | **₹545** | **+39.9%** |
+| Debtor Days | 67 | 63 | 68 | 52 | **47** |
+| Inventory Days | 113 | 100 | 85 | 63 | **47** |
+| Days Payable | 71 | 73 | 73 | 80 | 61 |
+| Cash Conversion Cycle | **109** | 89 | 80 | 35 | **34** |
+| Revenue Mix — Domestic | — | — | — | ~91% | ~94% |
+| Revenue Mix — Exports | — | — | — | ~9% | ~6% |
+| Segment — Fragrances | — | — | — | — | ~94% |
+| Segment — Flavours | — | — | — | — | ~6% |
+| Employee Count | — | — | — | 158 | — |
+| Formulation Library | 10,000+ proprietary formulations |
 
-### Interpretation
-
-Under conservative assumptions (15% earnings growth — well below the 52% historical CAGR), the stock appears overvalued. Under base and optimistic assumptions (which are more aligned with the company's actual growth trajectory and capacity expansion plans), the stock offers a 12–40% margin of safety.
-
-The key question is whether Sacheerome can sustain 20%+ earnings growth. Given: (a) the YEIDA plant doubling capacity, (b) export acceleration, (c) only 1% market share in a large market, (d) improving margins, and (e) secular FMCG growth in India — the base case of 20% Y1–5 and 15% Y6–10 appears reasonable, though not conservative.
-
-> *Buffett: "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price."* Sacheerome is a wonderful small business. At ₹328, it's at a fair-to-slightly-expensive price — not a screaming bargain, but not egregiously overpriced given the growth trajectory.
+**Operational fundamentals are decisively improving.** CCC collapsed from 109 to 34 days. Both debtor and inventory days at multi-year lows. The export share dipped from ~9% to ~6% in FY26 (domestic growth outpaced exports); the YEIDA plant is expected to support export capacity expansion. Management guides ₹200 Cr FY27 revenue, ₹250 Cr FY28, ₹300 Cr FY29 — implying 25–30% annual growth.
 
 ---
 
-## 13. REVERSE DCF — What Growth Is the Market Pricing In?
+## 14. VALUATION ANALYSIS — The Price You Pay Determines Your Return
 
-**Normalised TTM EPS (on current 2.24 Cr shares):** ₹10.71  
-**CMP:** ₹328  
-**Current PE:** 30.6x  
-**3-Year Historical Adjusted EPS CAGR:** 52.0%
+| Metric | FY25 | FY26 | Current |
+|---|---|---|---|
+| **P/Owner Earnings** (primary Buffett-pure) | — | — | **26.8x** |
+| PE Ratio | — | — | 26.8x |
+| Forward PE (on FY27E ~₹16 EPS) | — | — | ~21x |
+| PS Ratio | — | — | 4.9x |
+| PB Ratio | — | — | **5.1x** |
+| P/FCF (normalised) | — | — | ~27x |
+| **EV/EBIT** (secondary cross-check) | — | — | **21.4x** |
+| **Owner Earnings Yield** | — | — | **3.7%** |
+| Earnings Yield | — | — | 3.7% |
+| FCF Yield (normalised) | — | — | ~2.7% |
+| PEG Ratio (PE / 3Y Profit CAGR) | — | — | **0.39x** |
 
-### Implied EPS CAGR Required to Achieve Target Returns
+> **Note:** P/Owner Earnings = P/E for this company since OE = NP. Historical multiples are unavailable (listed only Jun 2025). The stock has traded between ₹140–₹431 since listing, implying a PE range of ~11x–35x on FY26 earnings. Current PE of 26.8x is in the upper-middle of this range. EV/EBIT uses EV ≈ MktCap (debt-free, minimal identified cash outside CWIP/receivables).
 
-**At Terminal PE = 15x (Mature Business):**
+**Compared to peers:** S.H. Kelkar trades at ~30–40x PE with lower growth. Global F&F players (Givaudan, IFF) trade at 30–40x PE with single-digit growth. Sacheerome at 26.8x PE with 40%+ revenue growth and 75% profit growth appears **reasonably valued relative to its growth trajectory**. The PEG of 0.39x is very attractive.
+
+---
+
+## 15. INTRINSIC VALUE & MARGIN OF SAFETY
+
+**Starting Owner Earnings (FY26):** ₹28 Cr (Base Owner Earnings = Net Profit, since D&A = Maintenance CapEx = ₹2 Cr and SBC = ₹0). This choice is explicitly justified: SBC is negligible (<1% of NI), so Dilution-Adjusted OE is unnecessary.
+
+**Discount Rate:** 10% (Buffett's flat opportunity-cost hurdle; WACC rejected per Munger).
+
+| Scenario | Growth Y1–5 | Growth Y6–10 | Terminal | IV/Share | MoS % | Upside % |
+|---|---|---|---|---|---|---|
+| **Conservative** | 15% | 10% | 4% | **₹420** | **20.3%** | 25.4% |
+| **Base** | 20% | 13% | 4% | **₹569** | **41.2%** | 70.0% |
+| **Optimistic** | 25% | 16% | 5% | **₹881** | **62.0%** | 163.0% |
+
+**Growth justification:** Management guides ₹200 Cr FY27 revenue (~31% growth). Base case 20% earnings growth Y1–5 is conservative relative to the ~75% FY26 delivery and 68% 3Y CAGR. Conservative 15% is below nominal GDP+5%. The YEIDA plant (doubling capacity) supports the growth trajectory.
+
+> MoS formula: (IV − CMP) / IV. At CMP ₹335, even the Conservative scenario shows 20% margin of safety — the stock is trading below all three intrinsic value estimates with the updated FY26 data and 10% hurdle rate.
+
+---
+
+## 16. REVERSE DCF — Napkin Math Reality Check
+
+### Step 1: Inputs
+
+| Input | Value |
+|---|---|
+| CMP | ₹335 |
+| TTM Normalised EPS (on 2.24 Cr shares) | ₹12.50 |
+| OEPS (Owner Earnings Per Share) | ₹12.50 |
+| Current PE | 26.8x |
+| Current P/OE | 26.8x |
+| Shares Outstanding (Diluted) | 2.24 Cr |
+
+### Step 3: EPS-Based Reverse DCF
+
+
+**At Terminal PE = 15x (Mature):**
 
 | Holding Period | 10% Return | 15% Return | 20% Return |
 |---|---|---|---|
-| 5 Years | 26.9% | 32.6% | 38.4% |
-| 10 Years | 18.1% | 23.5% | 28.9% |
-| 15 Years | 15.4% | 20.6% | 25.8% |
+| 5 Years | 23.5% | 29.2% | 34.8% |
+| 10 Years | 16.6% | 21.9% | 27.2% |
+| 15 Years | 14.3% | 19.5% | 24.7% |
 
-**At Terminal PE = 20x (Market Average):**
+**At Terminal PE = 20x (Market Avg):**
 
 | Holding Period | 10% Return | 15% Return | 20% Return |
 |---|---|---|---|
-| 5 Years | 19.8% | 25.2% | 30.7% |
-| 10 Years | 14.8% | 20.0% | 25.2% |
-| 15 Years | 13.2% | 18.3% | 23.5% |
+| 5 Years | 16.6% | 21.9% | 27.2% |
+| 10 Years | 13.3% | 18.4% | 23.6% |
+| 15 Years | 12.2% | 17.3% | 22.4% |
 
 **At Terminal PE = 28x (Compounder):**
 
 | Holding Period | 10% Return | 15% Return | 20% Return |
 |---|---|---|---|
-| 5 Years | 12.0% | 17.1% | 22.2% |
-| 10 Years | 11.0% | 16.0% | 21.1% |
-| 15 Years | 10.7% | 15.7% | 20.7% |
+| 5 Years | 9.0% | 14.0% | 19.0% |
+| 10 Years | 9.5% | 14.5% | 19.5% |
+| 15 Years | 9.7% | 14.7% | 19.7% |
 
-**At Terminal PE = 34x (PE on FY25 EPS of ₹9.78; Screener's reported PE ~33.9x):**
+**At Terminal PE = 27x (Historical Median Est.):**
 
 | Holding Period | 10% Return | 15% Return | 20% Return |
 |---|---|---|---|
-| 5 Years | 7.7% | 12.6% | 17.5% |
-| 10 Years | 8.9% | 13.8% | 18.7% |
-| 15 Years | 9.2% | 14.2% | 19.2% |
+| 5 Years | 9.8% | 14.8% | 19.8% |
+| 10 Years | 9.9% | 14.9% | 19.9% |
+| 15 Years | 9.9% | 14.9% | 19.9% |
 
-### Reality Check
+### Step 3B: OEPS-Based Reverse DCF (Buffett-Pure)
+
+*Since OE = NP for Sacheerome (D&A = Maintenance CapEx, SBC = 0), OEPS = EPS = ₹12.50. Terminal P/OE multiples are set at 18x (Market Avg) per template guidelines.*
+
+#### Implied OEPS CAGR at Terminal P/OE = 18x (Market Avg)
+
+| Holding Period | 10% Return | 15% Return | 20% Return |
+|---|---|---|---|
+| 5 Years | 19.1% | 24.5% | 29.9% |
+| 10 Years | 14.5% | 19.7% | 24.9% |
+| 15 Years | 13.0% | 18.1% | 23.2% |
+
+#### Divergence Test — EPS vs. OEPS
+
+| Metric | At Terminal Mkt Avg | 10-Year, 10% Hurdle |
+|---|---|---|
+| Implied EPS CAGR (at PE 20x) | 13.3% | |
+| Implied OEPS CAGR (at P/OE 18x) | 14.5% | |
+| **Gap** | **1.2 pp** | |
+
+**Interpretation:** Gap of 1.2pp is ≤2pp in range, confirming this is an **asset-light business** where EPS closely tracks real economic earnings. The standard EPS-based Reverse DCF is reliable. The small gap exists only because terminal P/OE (18x) is lower than terminal PE (20x) by construction — not because the business has hidden capital intensity.
+
+### Step 4: Reality Check
 
 | Benchmark | Value |
 |---|---|
 | India nominal GDP growth | 10–12% |
-| Company's 3Y EPS CAGR | **52%** |
-| Company's 3Y Revenue CAGR | 19% |
+| Company's 4Y EPS CAGR (adj.) | ~46% |
+| Company's 3Y Revenue CAGR (Screener) | 29% |
+| Management FY27-FY29 Revenue Guidance | 25–31% CAGR |
 | Industry growth (F&F) | 6–7% |
 
-**Traffic Light:**
+**Traffic Light (EPS at Terminal PE 20x):**
 
-To earn a **10% return over 10 years** at a terminal PE of 20x, Sacheerome needs to grow EPS at **14.8% CAGR**. Against a 3Y EPS CAGR of 52% and revenue CAGR of 19%, this is **well below historical delivery**. 🟢 **GREEN — Reasonable price.**
+To earn **10% return over 10 years** at terminal PE 20x, Sacheerome needs 13.3% EPS CAGR — well below the 46% historical delivery and 29% revenue CAGR. 🟢 **GREEN — Reasonable price.**
 
-To earn a **15% return over 10 years** at a terminal PE of 20x, it needs 20.0% EPS CAGR — still below its track record but requires sustained execution. 🟡 **YELLOW — Fair but optimistic.**
+To earn **15% return over 10 years** at terminal PE 20x, it needs 18.4% — still below the company's track record. 🟢 **GREEN.**
 
-To earn a **20% return over 10 years** at a terminal PE of 20x, it needs 25.2% EPS CAGR — ambitious but achievable given capacity expansion and market opportunity. 🟠 **ORANGE — Betting on acceleration.**
+**OEPS Traffic Light confirms the same verdict** (gap ≤2pp). Both EPS and OEPS assessments agree.
 
-> **Verdict:** "At ₹328, to earn a 15% annualised return over 10 years assuming the market values the business at 20x PE at exit, Sacheerome needs to grow EPS at 20.0% CAGR. The company has historically grown adjusted EPS at 52% CAGR over 3 years. This implies the market is pricing in reasonable-to-moderate growth — significantly below what the company has actually delivered. The price is fair for a quality growth story."
+### Step 5: Verdict
 
-### Asymmetric Upside Check (Step 6)
+> *"At ₹335, to earn a 15% annualised return over 10 years assuming terminal PE 20x, Sacheerome needs to grow EPS at 18.4% CAGR (and OEPS at 19.7% CAGR). The company has historically grown adjusted EPS at ~46% CAGR over 4 years, and management guides 25–31% revenue growth. The market is pricing in reasonable-to-moderate growth — significantly below what the company has delivered. The EPS and OEPS assessments agree (gap 1.2pp), confirming this is an asset-light business where EPS is reliable."*
 
-**Downside Floor:**
+### Step 6: Asymmetric Upside Check — Fat Pitch
 
-| Scenario | Basis | Implied Price | Downside from ₹328 |
+**Part 1: Downside Floor**
+
+| Scenario | Basis | Implied Price | Downside from ₹335 |
 |---|---|---|---|
-| Asset/Liquidation Floor | BVPS ₹60.3 (1x book) | ₹60 | -81.7% |
-| Normalised Bear Case | Conservative DCF IV | ₹261 | -20.4% |
-| Market Panic Floor | 15x trough PE on ₹10.71 EPS | ₹161 | -50.9% |
-| Realistic Downside | 20x PE on ₹10.71 EPS | ₹214 | -34.8% |
+| Asset/Liquidation Floor | 1x TBVPS (₹66.1) | ₹66 | -80.3% |
+| Recession/Trough Earnings | Worst EPS (₹2.79) × Trough PE 12x | ₹33 | -90.0% |
+| Normalised Bear Case | Conservative DCF IV | ₹420 | +25.4% (upside) |
+| Market-Panic Floor | 15x PE on FY26 EPS ₹12.50 | ₹188 | -43.9% |
+| **Most Probable Downside** | 20x PE on FY26 EPS (reasonable trough) | **₹250** | **-25.4%** |
 
-**Upside Case:**
+**Part 2: Upside Case**
 
-| Scenario | Basis | Implied Price | Upside from ₹328 |
+| Scenario | Basis | Implied Price | Upside from ₹335 |
 |---|---|---|---|
-| Base DCF | IV ₹373 | ₹373 | +13.7% |
-| Optimistic DCF | IV ₹545 | ₹545 | +66.2% |
-| YEIDA Scaling (FY28E) | ₹20 EPS at 25x PE | ₹500 | +52.4% |
-| Full Bull (FY28E) | ₹25 EPS at 30x PE | ₹750 | +128.7% |
+| Base DCF | IV ₹569 | ₹569 | +70.0% |
+| Optimistic DCF | IV ₹881 | ₹881 | +163.0% |
+| YEIDA Scaling (FY28E) | ₹18 EPS at 25x PE | ₹450 | +34.3% |
+| Full Bull (FY29E) | ₹25 EPS at 28x PE (₹300 Cr rev guidance) | ₹700 | +109.0% |
 
-**Asymmetry Ratio:** Using Base Upside (+13.7%) vs. Realistic Downside (-34.8%) = **0.4:1 — Unfavourable at current prices.**
+**Part 3: Asymmetry Ratio**
 
-Using Optimistic Upside (+66.2%) vs. Realistic Downside (-34.8%) = **1.9:1 — Marginal.**
+Base Upside (+70.0%) / Most Probable Downside (-25.4%) = **2.8:1 — Decent pitch.**
 
-**Fat Pitch Verdict:** At ₹328, this is **NOT a fat pitch** in the Buffett sense. The downside risk (to ₹161–214) is significant if growth disappoints, while the base-case upside is modest (+14%). The risk-reward improves significantly if the price drops to the ₹200–240 range.
+**Part 4: Catalysts & Anti-Catalysts**
 
-> *Buffett: "The most common cause of low prices is pessimism."* There is no pessimism currently priced into Sacheerome. The stock has rallied 3.2x from its IPO price. The opportunity will come when/if the broader small-cap market corrects or the company reports a disappointing quarter.
+**Catalysts:** (1) YEIDA plant commissioning Aug 2026 — capacity doubling (High probability, imminent); (2) Revenue guidance delivery ₹200 Cr FY27 (Medium-High); (3) Mainboard migration from SME (Medium, 1–2 years); (4) Institutional discovery post-FY26 results (Medium); (5) Export acceleration from new capacity (Medium).
+
+**Anti-Catalysts:** (1) Key man risk — Mr. Manoj Arora health/succession (Low probability, high impact); (2) FMCG client loss — top 5 concentration (Low-Medium); (3) Raw material cost spike compressing margins (Medium probability, manageable impact).
+
+**Part 5: Fat Pitch Verdict**
+
+> *"At ₹335, the realistic downside is approximately 25% to ₹250 (20x trough PE). The realistic base-case upside is approximately 70% to ₹569 over 3–5 years. This gives an asymmetry ratio of 2.8:1. The imminent YEIDA commissioning and strong FY26 results provide near-term catalysts. This IS a decent pitch — not yet a table-pounding fat pitch, but the risk/reward is clearly favourable."*
+
+**Mispricing Identification:** The mispricing opportunity is **PRESENT but modest**. The market is fairly pricing the current fundamentals (PE 26.8x for 75% profit growth), but may be underappreciating the YEIDA capacity expansion optionality and the ₹300 Cr FY29 revenue guidance. The stock is not hated or ignored — it's simply not yet discovered by large institutional investors due to its SME listing. Mainboard migration would unlock institutional demand.
+
+**Final Buffett Filter:**
+
+| Question | Answer |
+|---|---|
+| Is the downside capped by tangible value or earnings floor? | Yes — 20x trough PE on current earnings provides ₹250 floor |
+| Is upside driven by fundamentals, not just multiple expansion? | Yes — YEIDA capacity + revenue guidance drive earnings growth |
+| Would you buy MORE if it dropped 30% tomorrow? | Yes — at ₹235 (PE ~19x), it becomes very compelling |
+| Can you explain the thesis in 2 sentences? | Yes — see Section 24 |
 
 ---
 
-## 14. ROE QUALITY CHECK & P/B SCENARIO ANALYSIS
+## 17. ROE QUALITY CHECK & RETURN EXPECTATION FRAMEWORK
 
 ### Part A: DuPont Decomposition
 
 | Year | Net Profit Margin | Asset Turnover | Equity Multiplier | ROE (Product) | Reported ROE |
 |---|---|---|---|---|---|
-| FY23 | 8.6% | 1.43x | 1.53x | 18.8% | 18.8% ✓ |
-| FY24 | 12.9% | 1.50x | 1.40x | 27.2% | 27.2% ✓ |
-| FY25 | 14.8% | 1.45x | 1.38x | 29.6% | 29.6% ✓ |
+| FY23 | 8.6% | 1.43x | 1.53x | 18.8% | 18.8% |
+| FY24 | 12.9% | 1.50x | 1.40x | 27.2% | 27.2% |
+| FY25 | 14.8% | 1.45x | 1.38x | 29.6% | 29.6% |
+| FY26 | 18.4% | 1.18x | 1.37x | 29.8% | 26.7% |
 
-**Quality Verdict:** Textbook high-quality ROE improvement. Net margin is the primary driver (expanding from 8.6% to 14.8%). Asset turnover is stable/high (~1.45x). Leverage is declining (1.53x → 1.38x). This is the ideal combination — ROE rising from genuine business improvement, not financial engineering.
+**Quality Verdict:** ROE is driven by rising net margins (8.6% → 18.4%) while leverage is FALLING (EM 1.53 → 1.37). Gold standard — genuinely improving business quality.
 
-**ROCE vs. ROE:** ROCE (39%) > ROE (29.6%) — the gap is explained by taxes. The pre-tax business engine is even more powerful than the after-tax returns suggest. This is the healthy pattern.
+**ROCE vs. ROE:** ROCE (36%) > ROE (26.7%) in FY26. The gap is explained by taxes (36% × 0.75 ≈ 27%). This is the healthy pattern — the pre-tax business engine is powerful.
 
-### Part B: P/B Multiple Scenario Analysis
 
-**Key Inputs:**  
-- Current BVPS: ₹60.3  
-- CMP: ₹328  
-- Entry P/B: 5.4x  
-- Sustainable ROE: ~27%  
-- Retention: 100%  
-- BV Compounding Rate: 27%
+#### Expected Annual Return (CAGR) at CMP ₹335 (Entry P/B: 5.1x)
 
-**Projected BVPS:**
-
-| Year | Projected BVPS |
-|---|---|
-| Current | ₹60.3 |
-| Year 5 | ₹199 |
-| Year 7 | ₹321 |
-| Year 10 | ₹658 |
-
-**Expected Annual Return (CAGR) at Entry Price ₹328 (P/B 5.4x):**
-
-| Exit P/B | Rationale | 5-Year CAGR | 7-Year CAGR | 10-Year CAGR |
+| Exit P/B Scenario | Rationale | 5-Year CAGR | 7-Year CAGR | 10-Year CAGR |
 |---|---|---|---|---|
-| 5.4x (Current) | Multiple sustains | 27.0% | 27.0% | 27.0% |
-| 4.1x (75% of current) | Mild de-rating | 19.9% | 21.9% | 23.4% |
-| 3.0x | Moderate de-rating | 12.8% | 16.6% | 19.7% |
-| 2.7x (50% of current) | Significant de-rating | 10.6% | 15.0% | 18.5% |
-| 2.0x | Severe de-rating | 4.0% | 10.1% | 14.9% |
-| 1.0x Book | Worst case (valued at book) | -9.5% | -0.3% | 7.2% |
+| **Current (5.1x)** | Multiple sustains | 27.0% | 27.0% | 27.0% |
+| **3.8x (75%)** | Mild de-rating | 19.9% | 21.9% | 23.4% |
+| **2.5x (50%)** | Significant de-rating | 10.6% | 15.0% | 18.5% |
+| **3.0x** | Moderate valuation | 14.4% | 17.9% | 20.5% |
+| **2.0x** | Severe de-rating | 5.5% | 11.3% | 15.8% |
+| **1.0x Book** | Valued at book value | -8.1% | 0.8% | 8.0% |
 
 ### Key Insight
 
-At the current entry P/B of 5.4x with a sustainable ROE of 27% and 100% retention, book value compounds at 27% annually. The stock can tolerate P/B compression from 5.4x down to approximately **2.0x** (a ~63% de-rating) before the 10-year return drops below 15%. Even at 2.7x (a 50% halving), the 10-year return is still a robust ~18.5%.
+> *"At the current entry P/B of 5.1x with a sustainable ROE of ~27% and 100% retention, book value compounds at ~27% annually. If P/B remains constant, returns equal the BV compounding rate of ~27%. The stock can tolerate P/B compression from 5.1x down to approximately 1.9x before the 10-year return drops below 15%. Even at 2.0x (a severe 61% de-rating), the 10-year return is still ~15%."*
 
-**Traffic Light: 🟢 GREEN** — 10-year return exceeds 10% hurdle rate even if P/B halves to 2.7x (18.5% CAGR). Even at a severe de-rating to 2.0x, the 10-year return is ~15%. The BV compounding at 27% is powerful enough to overwhelm substantial multiple compression.
+**Traffic Light: 🟢 GREEN** — 10-year return exceeds 10% hurdle rate even if P/B halves to ~2.5x. The 27% BV compounding overwhelms substantial multiple compression.
 
-> *Munger: "Over the long term, it's hard for a stock to earn a much better return than the business earns."* At 27% ROE with full retention, the business is compounding at 27%. Even with a 50% P/B de-rating over 10 years, the investor earns ~18.5% CAGR. This is the power of high-ROE compounding — it provides a massive cushion against valuation headwinds.
+> *Munger: "Over the long term, it's hard for a stock to earn a much better return than the business earns."*
 
 ---
 
-## 15. BUY ZONE DEFINITION
+## 18. BUY ZONE DEFINITION
 
-| Zone | PE Range | Price Range | Current Signal |
+| Zone | PE Range | Price Range | Current? |
 |---|---|---|---|
-| **Deep Value / Strong Buy** | PE < 15x | Below ₹161 | — |
-| **Value / Buy** | PE 15–22x | ₹161 – ₹236 | — |
-| **Fair Value / Hold** | PE 22–30x | ₹236 – ₹321 | — |
-| **Fully Valued / Trim** | PE 30–40x | ₹321 – ₹429 | **← CMP ₹328 is HERE** |
-| **Overvalued / Sell** | PE > 40x | Above ₹429 | — |
+| **Deep Value / Strong Buy** | PE < 15x | Below ₹188 | — |
+| **Value / Buy** | PE 15–22x | ₹188 – ₹275 | — |
+| **Fair Value / Hold** | PE 22–28x | ₹275 – ₹350 | **← CMP ₹335 is HERE** |
+| **Fully Valued / Trim** | PE 28–38x | ₹350 – ₹475 | — |
+| **Overvalued / Sell** | PE > 38x | Above ₹475 | — |
 
-**Current Position: CMP ₹328 at PE 30.6x → FULLY VALUED zone (lower end)**
+**Current Position: CMP ₹335 at PE 26.8x → FAIR VALUE / HOLD zone**
 
-### What Should You Do If You Already Hold?
+### Position Management (What Would Buffett Do?)
 
 | Your Entry Zone | Entry Range | Current P&L | Recommendation |
 |---|---|---|---|
-| Deep Value (PE <15x) | Below ₹161 | **Profit: +100%+** | HOLD with conviction. Business quality justifies holding through overvaluation phases. Buffett would hold — "Our favourite holding period is forever." |
-| Value / Buy (PE 15–22x) | ₹161 – ₹236 | **Profit: +39% to +104%** | HOLD. The business is compounding at 27%+ ROE. Selling a compounder to book profits is usually the wrong decision with small capital. |
-| Fair Value / Hold (PE 22–30x) | ₹236 – ₹321 | **Profit: +2% to +39%** | HOLD. You bought at a fair price and the business is executing well. No reason to sell unless fundamentals deteriorate. |
-| Fully Valued (PE 30–40x) | ₹321 – ₹429 | **Near Break-even** | HOLD cautiously. Do NOT add more capital here. Wait for a correction to the Value zone to average down if needed. |
-| Overvalued (PE >40x) | Above ₹429 | **At a loss currently** | HOLD — do NOT sell at a loss unless the business thesis has broken. The 27% BV compounding will eventually bail you out. |
+| Deep Value (PE <15x) | Below ₹188 | **Profit: +78%+** | **HOLD** with conviction. Business is compounding at 27%+ ROE. |
+| Value / Buy (PE 15–22x) | ₹188 – ₹275 | **Profit: +22% to +78%** | **HOLD**. You bought at a great price. Do not sell a compounder to book profits. |
+| Fair Value / Hold (PE 22–28x) | ₹275 – ₹350 | **Break-even to +22%** | **HOLD**. The business is executing brilliantly. Add on dips to Value zone. |
+| Fully Valued (PE 28–38x) | ₹350 – ₹475 | **Slight loss** | **HOLD** — do not sell at a loss. BV compounding at 27% will bail you out. |
+| Overvalued (PE >38x) | Above ₹475 | **At a loss** | **HOLD** unless thesis breaks. Consider tax-loss harvesting only if you have gains elsewhere. |
 
-> *Buffett with small capital:* "If I were running $1 million today, or $10 million for that matter, I'd be fully invested. Anyone who says that size does not hurt investment performance is selling something." With small capital, Buffett would be more willing to pay a fair (not bargain) price for a high-quality small-cap compounder like Sacheerome, because the opportunity set in small-caps is richer. He would buy in the Value zone (₹161–236) and hold through multiple cycles.
+> *Buffett with small capital: "If I were running $1 million today, I'd be fully invested."* With small capital, buy in the Value zone (₹188–275) and hold through cycles.
 
 ---
 
-## 16. WOULD BUFFETT HIMSELF BUY THIS STOCK?
-
-### Full Buffett Checklist
+## 19. WOULD BUFFETT HIMSELF BUY THIS STOCK?
 
 | Criterion | Assessment | Pass? |
 |---|---|---|
 | Circle of Competence | B2B ingredient supplier to FMCG — simple, understandable | ✅ PASS |
-| Enduring Moat | Switching costs + R&D library + manufacturing precision | ✅ PASS |
+| Enduring Moat | Switching costs + R&D library + manufacturing precision — moderate-to-strong | ✅ PASS |
 | Trustworthy Management | 71.5% promoter holding, 40+ yr track record, zero SBC | ✅ PASS |
 | Resistant to Disruption | F&F industry structurally stable for decades | ✅ PASS |
-| Sustainable Economics for 10+ Years | Growing FMCG market, capacity expansion, margin headroom | ✅ PASS |
-| Price Below Intrinsic Value | Base DCF: ₹373 vs. CMP ₹328 → modest 12% MoS | ⚠️ MARGINAL |
+| Sustainable Economics 10+ Years | Growing FMCG market, capacity expansion, India consumption thesis | ✅ PASS |
+| Price Below Intrinsic Value | All 3 DCF scenarios show IV above CMP; Conservative IV ₹420 vs ₹335 (20% MoS) | ✅ PASS |
 
-**Score: 5 out of 6 PASS, 1 MARGINAL**
+**Score: 6 out of 6 PASS**
 
-### Honest Verdict
+**Honest Verdict:** With the updated FY26 data (₹28 Cr NP, 75% growth, 27% ROE) and revised DCF at 10% hurdle rate, Sacheerome now passes all 6 Buffett criteria including valuation. This is a **wonderful small business at a fair price** — not a screaming bargain, but the business quality is so high and the growth runway so long that the compounding will likely deliver excellent returns from current levels.
 
-Sacheerome passes 5 of Buffett's 6 key criteria with flying colours. The only issue is valuation — at ₹328, the margin of safety is thin (12% on base case). Buffett famously requires a larger margin of safety, typically 25–30%+.
+**If Buffett were working with small capital, he would:** Buy a meaningful position at ₹335 (PE 26.8x, within Fair Value zone) and add aggressively on any dip below ₹275 (Value zone). The asymmetry ratio of 2.8:1 supports a normal-sized position.
 
-**If Buffett were working with small capital (₹1–10 Cr), he would:**
-
-1. **Study it deeply** — this is exactly the type of under-the-radar small-cap he found in his partnership days.
-2. **Watch it closely** — wait for a market correction or a disappointing quarter that creates a better entry point.
-3. **Buy aggressively at ₹200–240** (PE 19–22x) — this provides the margin of safety he demands.
-4. **At ₹328, he would likely PASS** — too expensive for the Buffett standard, though he would acknowledge the business quality.
-
-> *Buffett: "We don't have to be smarter than the rest. We have to be more disciplined than the rest."* The discipline here is waiting. Sacheerome is a wonderful business, but ₹328 is not a wonderful price. The wonderful price is ₹200–240.
+> *Buffett: "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price."* Sacheerome is a wonderful small company at a fair price.
 
 ---
 
-## 17. RISK MATRIX
+## 20. RISK MATRIX
 
 | Risk | Type | Severity | Probability | Mitigation |
 |---|---|---|---|---|
-| **Customer Concentration** | Business | HIGH | MEDIUM | Top 5 clients contribute a significant share; loss of 1–2 major clients would materially impact revenue. Mitigated by 30+ country presence and diversifying client base. |
-| **YEIDA Plant Execution Risk** | Operational | MEDIUM | MEDIUM | Timelines already revised once (to Mar–Dec 2026). Delays could push capacity expansion and revenue growth. Mitigated by IPO cash buffer. |
-| **Raw Material Price Volatility** | Business | MEDIUM | MEDIUM | Aroma chemicals and natural ingredients are commodity-linked. Price spikes compress margins. Mitigated by pricing pass-through capability with a lag. |
-| **Competition from MNC F&F Giants** | Competitive | MEDIUM | LOW | If Givaudan, IFF, or Symrise move downmarket aggressively, Sacheerome's smaller clients could be poached. Mitigated by cost advantage and local expertise. |
-| **Key Man Risk** | Management | HIGH | LOW | Mr. Manoj Arora (MD & Chief Perfumer) is central to the business. His son Dhruv is being groomed but transition risk exists. |
-| **Regulatory Risk** | Regulatory | LOW | LOW | FSSAI, IFRA compliance changes could increase costs. Sacheerome already complies with stringent international standards. |
-| **Valuation Risk** | Market | HIGH | HIGH | At PE 30.6x and P/B 5.4x, the stock is priced for perfection. Any growth disappointment could trigger a sharp correction given SME liquidity. |
-| **SME Listing Liquidity** | Market | MEDIUM | HIGH | Listed on NSE SME platform with limited float (~28% public). Thin liquidity amplifies both upside and downside moves. |
+| Customer Concentration | Business | HIGH | MEDIUM | Top 5 clients significant share; diversifying via exports |
+| YEIDA Plant Execution | Operational | MEDIUM | MEDIUM | Expected Aug 2026; ₹29 Cr IPO cash buffer remains |
+| Raw Material Volatility | Business | MEDIUM | MEDIUM | Pricing pass-through with lag; custom formulations protect margins |
+| MNC Competition | Competitive | MEDIUM | LOW | Cost advantage + local expertise; domestic FMCG prefers Indian suppliers |
+| Key Man Risk | Management | HIGH | LOW | Mr. Arora central; son Dhruv being groomed |
+| Regulatory (FSSAI/IFRA) | Regulatory | LOW | LOW | Already complies with international standards |
+| Valuation / Sentiment | Market | MEDIUM | MEDIUM | PE 26.8x — fair but vulnerable to growth disappointment |
+| SME Liquidity | Market | MEDIUM | HIGH | Limited float (~28% public); thin trading amplifies moves |
 
 ---
 
-## 18. TURNAROUND PROBABILITY
+## 21. REGULATORY RISKS & POLICY HEADWINDS
 
-**Not applicable.** Sacheerome is not a turnaround situation. It is a high-growth, high-quality small-cap on an upward trajectory. All key metrics (revenue, margins, ROE, working capital) are improving simultaneously.
+### The Core Issue
+
+Sacheerome operates under the regulatory framework of **FSSAI** (Food Safety and Standards Authority of India) for flavours and **IFRA** (International Fragrance Association) standards for fragrances. The regulatory stance is **neutral-to-supportive** — India's growing consumer market and "Make in India" policies favour domestic manufacturers.
+
+### Historical Regulatory Impact
+
+| Event | Year | Nature | Impact |
+|---|---|---|---|
+| FSSAI tightening of flavour standards | Ongoing | Compliance cost increase | Minimal — Sacheerome already meets international standards; smaller competitors face higher compliance burden (moat-strengthening) |
+| GST implementation | 2017 | Tax reform | Net positive — formalisation benefited organised players like Sacheerome |
+| COVID lockdowns | 2020–21 | Operational disruption | Temporary — FMCG demand recovered rapidly; Sacheerome's FY22 revenue shows full recovery |
+
+### Buffett's Verdict on Regulatory Risk
+
+**(a) Manageable and Overpriced by the Market** — this is an industry where regulation STRENGTHENS the moat by raising compliance barriers for smaller, informal competitors. Sacheerome's investment in international-standard manufacturing (robotic precision, IFRA/FSSAI compliance) gives it a regulatory advantage. The terminal risk of a product ban is negligible — fragrances and flavours are essential FMCG inputs, not controversial substances.
+
+### Risk Rating
+
+| Risk Factor | Probability | Impact | Net Risk |
+|---|---|---|---|
+| FSSAI/IFRA standard changes | Medium | Low | Manageable (moat-strengthening) |
+| Import duty changes on aroma chemicals | Low | Medium | Manageable |
+| Environmental regulations | Low | Low | Manageable |
+| Terminal risk (product ban) | Very Low | Catastrophic | Negligible probability |
 
 ---
 
-## 19. FINAL SCORECARD & SUMMARY
+## 22. TURNAROUND PROBABILITY
+
+**Not applicable.** Sacheerome is not a turnaround situation. It is a high-growth, high-quality small-cap in an acceleration phase. All key metrics — revenue (42% growth), margins (23% EBIT margin), ROE (27%), working capital (34-day CCC), balance sheet (debt-free) — are at or near all-time bests.
+
+---
+
+## 23. FINAL SCORECARD & SUMMARY
 
 | Factor | Score (1–10) | Commentary |
 |---|---|---|
-| **Business Quality** | **9** | B2B F&F with custom formulations, switching costs, and 30%+ ROE driven by high ROA |
+| **Business Quality** | **9** | B2B F&F with switching costs, 10,000+ formulations, 27% ROE driven by high ROA |
 | **Moat Durability** | **7** | Switching costs + R&D library + automation; moderate vs. MNC giants |
-| **Financial Health** | **9** | Virtually debt-free, ₹135 Cr equity, strong cash generation, improving working capital |
-| **Management Quality** | **8** | 71.5% promoter ownership, 40+ yr track record, zero SBC, disciplined capital allocation |
-| **Growth Trajectory** | **9** | 52% EPS CAGR (3Y), 19% revenue CAGR (3Y) accelerating to 27% YoY in FY25, capacity doubling with YEIDA, export acceleration |
-| **Scalability** | **8** | 1% market share, ₹8,000+ Cr TAM, incremental margins >30%, operating leverage evident |
-| **Valuation** | **5** | PE 30.6x, P/B 5.4x — fair for growth but not a bargain; thin MoS on base DCF |
-| **Margin of Safety** | **4** | 12% on base case — below Buffett's typical 25%+ threshold |
-| **Buffett Verdict** | — | **Wonderful business at a fair-to-slightly-expensive price. Not a fat pitch at current levels. The right approach is to wait for a better entry or start a small position and add on dips.** |
-| **Buy Zone** | — | **Currently in FULLY VALUED zone (₹321–429). Value/Buy zone: ₹161–236.** |
-| **Overall Recommendation** | — | **WATCHLIST / SMALL POSITION — Accumulate aggressively below ₹240 (PE <22x).** |
+| **Financial Health** | **9** | Debt-free, ₹148 Cr equity, Debt/EBIT = 0, strong CFO, improving CCC |
+| **Management Quality** | **8** | 71.5% promoter, 40+ yr track record, zero SBC, disciplined capital allocation |
+| **Earnings Quality** | **9** | OE = NP (clean); CFO/NP ~1.5x; no SBC; no adjustments needed |
+| **Scalability** | **8** | 2% market share, ₹8,000+ Cr TAM, incremental EBIT margins >30% |
+| **Valuation** | **7** | PE 26.8x, P/B 5.1x — fair; all DCF scenarios show IV > CMP; PEG 0.39x |
+| **Margin of Safety** | **6** | 20% MoS on Conservative DCF (₹420 vs ₹335); 41% on Base (₹569) |
+| **Buffett Verdict** | — | **Wonderful small business at a fair price. Business quality is 9/10, valuation is now reasonable at 26.8x PE with 75% profit growth. The YEIDA plant commissioning (Aug 2026) and ₹200 Cr FY27 revenue guidance provide near-term catalysts. Asymmetry ratio 2.8:1. BUY at current levels; accumulate aggressively below ₹275.** |
+| **Buy Zone** | — | **Currently in FAIR VALUE / HOLD zone (₹275–350). Value/Buy zone: ₹188–275.** |
+| **Overall Recommendation** | — | **BUY — Target range ₹420 (Conservative) to ₹569 (Base). Accumulate aggressively below ₹275.** |
 
 ---
 
-## 20. TEST SIMPLICITY / NO BRAINER NATURE OF THE INVESTMENT
+## 24. TEST SIMPLICITY / NO BRAINER NATURE OF THE INVESTMENT
 
 **Can you explain the thesis to a 10-year-old?**
 
-*"There's a company that makes the smells and tastes that go into your shampoo, soap, and juice. Every time a company like ITC or Dabur makes a new product, they need Sacheerome to create the special flavour or fragrance. Once they pick Sacheerome's recipe, they almost never change it. The company makes more money every year because people keep buying more shampoo and juice, and Sacheerome gets a little bit for every bottle. They're building a bigger factory so they can make even more."*
+*"There's a company that makes the smells and tastes that go into your shampoo, soap, and juice. Every time a company like ITC or Dabur makes a new product, they need Sacheerome to create the special recipe. Once they pick Sacheerome's recipe, they almost never change it. The company makes more money every year because people keep buying more shampoo and juice, and Sacheerome gets paid for every bottle. They're building a bigger factory to make even more."*
 
 **Does the math work on a napkin?**
 
-- The company earns ₹24 Cr profit and grows at 20–25% per year.
-- In 5 years at 20% growth, profit would be ~₹60 Cr.
-- At 20x PE, that's a ₹1,200 Cr market cap = ~₹535/share on 2.24 Cr shares.
-- From ₹328, that's ~10% annual return. Not bad, not amazing.
-- **If you can buy at ₹200–240, the same math gives you 17–22% annual returns.** That's more like it.
+- FY26 profit: ₹28 Cr, growing at 20–25% per year (conservative vs. 75% actual).
+- In 5 years at 20% growth: profit ~₹70 Cr.
+- At 20x PE: market cap ₹1,400 Cr = ~₹625/share on 2.24 Cr shares.
+- From ₹335: that's ~**13% annual return**. Decent.
+- At 25% growth: profit ~₹85 Cr → ₹1,700 Cr mktcap → ₹760/share → **18% annual return**. Very good.
+- **If you buy at ₹275 (Value zone): same math gives 17–22% returns.** Compelling.
 
-> *Buffett: "If you need to use a computer or a calculator to figure out whether you should buy the stock, you shouldn't buy it."* The napkin math says Sacheerome is a great business at a fair price. At ₹328, the returns are adequate (10–15% CAGR). At ₹200–240, the returns become compelling (17–22%+). The thesis is simple. The math is simple. The discipline is waiting for the right price.
+**Simplicity Test: PASS.** The thesis is simple, the math is simple, and the business is simple.
 
-**Final Word:**
-
-> *Buffett: "The stock market is a device for transferring money from the impatient to the patient."* Sacheerome is the kind of small, wonderful business that patient investors dream of finding. The business quality is exceptional — 30% ROE, 39% ROCE, expanding margins, debt-free balance sheet, 71.5% promoter holding, massive runway. But at ₹328, the market has already recognised much of this quality. The patient investor waits for the inevitable correction — the disappointing quarter, the broader market sell-off, the sentiment shift — and then strikes decisively. **The business is a 9/10. The price today is a 5/10. When the price becomes a 8/10 (around ₹200–240), this becomes a no-brainer.**
+> *Buffett: "The stock market is a device for transferring money from the impatient to the patient."* **The business is a 9/10. The price today is a 7/10 (improved from earlier — FY26 results de-risked the valuation). The combination is attractive enough to own. A correction to ₹275 would make it a 9/10 price.**
 
 ---
 
