@@ -158,50 +158,92 @@ fmt_summary_green = wb.add_format({
 # (Name, Ticker, Exchange, Quality, DeepValueBelow, BuyBelow, FairBelow, OvervaluedAbove, ConsIV, BaseIV, OptIV, IsWeak, Notes)
 companies = [
     # ── Paints (7) ──
-    ("Asian Paints", "ASIANPAINT", "NSE", "8.6/10", 645, 922, 1198, 1638, 922, 1198, 1638, False, "India's finest paint franchise; 62x PE vs IV ₹922-1,638; AVOID, buy below ₹922"),
-    ("Berger Paints India", "BERGEPAINT", "NSE", "6.9/10", 240, 336, 432, 528, 210, 310, 399, False, "India #2 paint co; high-quality franchise but overvalued at ₹450; wait for ₹240-310"),
-    ("Kansai Nerolac Paints", "KANSAINER", "NSE", "5.6/10", 100, 135, 165, 200, 136, 178, 211, False, "#3 paint player with eroding moat; fully valued near Base IV ₹178; buy below ₹135"),
-    ("Indigo Paints", "INDIGOPNTS", "NSE", "7.0/10", 550, 670, 850, 1065, 774, 929, 1207, False, "Niche paint co with narrow eroding moat; Birla Opus pressure; wait for ₹550-650"),
-    ("Sirca Paints India", "SIRCA", "NSE", "7.4/10", 220, 308, 396, 550, 366, 442, 658, False, "Good niche wood-coatings business; fully priced with zero MoS; fat-pitch entry ₹275-315"),
-    ("Shalimar Paints", "SHALPAINTS", "NSE", "1.6/10", 0, 0, 0, 49, 0, 22, 35, True, "Value trap; chronic losses, no moat, eroding equity; STRONG AVOID at any price"),
-    ("JSW Dulux", "JSWDULUX", "NSE", "7.8/10", 1440, 2016, 2520, 3240, 1071, 1451, 2082, False, "Elite 42% ROCE paint franchise; at 2x IV post-divestment; watchlist ₹1,440-1,800"),
+    ("Asian Paints", "ASIANPAINT", "NSE", "8.6/10", 645, 922, 1198, 1638, 922, 1198, 1638, False, "Finest paint franchise; 62x PE, all DCF scenarios show negative MoS; AVOID; buy below ₹922"),
+    ("Berger Paints India", "BERGEPAINT", "NSE", "7.3/10", 240, 336, 432, 528, 210, 310, 399, False, "Wonderful business at crazy price; Paint War headwinds; wait for 30-40% correction to ₹240-310"),
+    ("Kansai Nerolac Paints", "KANSAINER", "NSE", "5.6/10", 100, 135, 165, 200, 136, 178, 211, False, "#3 paint player with eroding moat; ROE below cost of equity; buy ₹100-135"),
+    ("Indigo Paints", "INDIGOPNTS", "NSE", "7.0/10", 550, 670, 850, 1065, 774, 929, 1207, False, "Good business, narrow eroding moat; HOLD if owned; accumulate below ₹650"),
+    ("Sirca Paints India", "SIRCA", "NSE", "7.3/10", 220, 308, 396, 550, 366, 442, 658, False, "Niche wood coatings leader; fully priced at ₹430; fat pitch at ₹275-315"),
+    ("Shalimar Paints", "SHALPAINTS", "NSE", "1.8/10", 0, 0, 0, 49, 4, 22, 35, True, "Chronically loss-making; zero moat; value trap — no buy zone exists at any price"),
+    ("JSW Dulux", "JSWDULUX", "NSE", "7.8/10", 1440, 2016, 2520, 3240, 1071, 1451, 2082, False, "Wonderful 42% ROCE paint franchise at ~2x IV; watchlist at ₹1,440-1,800"),
     # ── FMCG & Consumer (6) ──
-    ("Britannia Industries", "BRITANNIA", "NSE", "8.7/10", 2700, 3600, 5000, 5900, 2030, 2369, 3281, False, "Wonderful biscuit franchise at crazy price; 57x PE vs IV ₹2,030-3,281; watchlist ₹2,700-3,600"),
-    ("Marico", "MARICO", "NSE", "8.6/10", 397, 529, 661, 793, 349, 421, 578, False, "Wonderful consumer franchise (40%+ ROIC) at terrible price; avoid at ₹757, watchlist ₹450"),
-    ("Page Industries", "PAGEIND", "NSE", "8.8/10", 18930, 25240, 35336, 44170, 11049, 17549, 21260, False, "Jockey India exclusive; elite ROE but zero MoS at ₹35,400; wait for ₹25,000 or below"),
-    ("United Spirits", "UNITDSPR", "NSE", "8.5/10", 559, 782, 1118, 1453, 551, 667, 914, False, "Wonderful Diageo spirits franchise; triple moat; deeply overvalued at 59x PE; wait ₹782"),
-    ("Godfrey Phillips India", "GODFRYPHLP", "NSE", "8.4/10", 1646, 1975, 2305, 2881, 1545, 2230, 2838, False, "Buffett-quality cigarette franchise at fair value; wait for <₹1,646 for strong-buy entry"),
-    ("Eternal", "ETERNAL", "NSE", "3.2/10", 40, 60, 100, 150, 43, 79, 152, True, "Overvalued consumer tech; negative EBIT, no moat, SBC-diluted; buy only below ₹40-60"),
-    # ── Industrials & Defence (5) ──
-    ("Cummins India", "CUMMINSIND", "NSE", "8.9/10", 1617, 2426, 3235, 4448, 2103, 2873, 3475, False, "Tech-moated industrial franchise; 36% ROCE, zero debt. 65x PE prices in perfection"),
-    ("Hindustan Aeronautics", "HAL", "NSE", "8.5/10", 2400, 3200, 4000, 4800, 3351, 5010, 6586, False, "Wonderful govt-monopoly defence business at full price; wait for 25-30% correction"),
-    ("CIE Automotive India", "CIEINDIA", "NSE", "7.3/10", 350, 450, 600, 750, 458, 703, 852, False, "Good auto-comp supplier; D/E 0.09, improving margins, EV pivot underway"),
-    ("Aeroflex Industries", "AEROFLEX", "NSE", "7.4/10", 100, 150, 200, 260, 108, 117, 148, False, "Niche metal hose exporter; strong ROCE but priced 2-4x IV at ₹289; wait ₹100-150"),
-    ("AGI Greenpac", "AGI", "NSE", "5.7/10", 325, 450, 650, 850, 937, 1367, 2134, False, "India's #2 container glass maker; freight-protected oligopoly. HNGIL return threatens OPM"),
-    # ── IT & Tech (3) ──
-    ("Zensar Technologies", "ZENSARTECH", "NSE", "6.7/10", 450, 650, 900, 1107, 900, 1107, 1316, False, "Cash-rich mid-tier IT at historically cheap 16x PE; qualified buy with 3-5yr horizon"),
-    ("Sonata Software", "SONATSOFTW", "NSE", "6.3/10", 266, 380, 500, 607, 380, 500, 607, False, "Microsoft ecosystem IT; margin recovery thesis conditional on EBIT rebound from trough"),
-    ("CMS Info Systems", "CMSINFO", "NSE", "7.4/10", 240, 320, 400, 500, 354, 671, 943, False, "India's #1 cash mgmt; zero debt, 24%+ ROCE. 3.2:1 asymmetry; accumulate ₹240-320"),
+    ("Britannia Industries", "BRITANNIA", "NSE", "8.7/10", 2700, 3600, 5000, 5900, 2030, 2369, 3281, False, "Wonderful A+ franchise at crazy price; 57x PE; fat pitch at ₹2,700-3,600"),
+    ("Marico", "MARICO", "NSE", "8.6/10", 397, 529, 661, 793, 349, 421, 578, False, "Wonderful consumer franchise (40%+ ROIC) at terrible price; avoid; wait for ₹450"),
+    ("Page Industries", "PAGEIND", "NSE", "8.7/10", 18930, 25240, 35336, 44170, 11049, 17549, 21260, False, "Jockey licensee; elite franchise but overvalued at ₹35,400; target ₹25,240 or below"),
+    ("United Spirits", "UNITDSPR", "NSE", "8.5/10", 559, 782, 1118, 1453, 412, 667, 914, False, "Wonderful Diageo franchise at terrible price (12.4x P/B); pass; buy aggressively below ₹782"),
+    ("Godfrey Phillips India", "GODFRYPHLP", "NSE", "8.5/10", 1646, 1975, 2230, 2881, 1545, 2230, 2838, False, "Capital-light Marlboro licensee; ~fair value at ₹2,141; accumulate below ₹2,000"),
+    ("Eternal", "ETERNAL", "NSE", "3.6/10", 40, 60, 100, 150, 43, 79, 152, True, "Loss-making food-tech at 202% above base DCF IV; avoid until sub-₹100"),
+    # ── Industrials & Defence (7) ──
+    ("Cummins India", "CUMMINSIND", "NSE", "8.9/10", 1617, 2426, 3235, 4448, 2103, 2873, 3475, False, "Exceptional franchise; 65x PE — all DCF scenarios show 45%+ overvaluation; wait ₹2,426"),
+    ("Hindustan Aeronautics", "HAL", "NSE", "8.5/10", 2400, 3200, 4000, 4800, 3351, 5010, 6586, False, "Wonderful govt-monopoly moat at full price; avoid new positions; accumulate on 25-30% correction"),
+    ("CIE Automotive India", "CIEINDIA", "NSE", "7.3/10", 350, 450, 600, 750, 458, 703, 852, False, "Good auto-comp at fair price; debt-free, margins expanding. Hold/buy on dips below ₹420"),
+    ("Aeroflex Industries", "AEROFLEX", "NSE", "7.3/10", 100, 150, 200, 260, 108, 117, 148, False, "Niche industrial franchise; genuine moat but 48-83% overvalued across all DCF scenarios"),
+    ("AGI Greenpac", "AGI", "NSE", "5.9/10", 325, 450, 650, 850, 937, 1367, 2134, False, "Glass bottle oligopolist at fair price on peak earnings; HNGIL return will compress margins"),
+    ("Swaraj Engines", "SWARAJENG", "NSE", "8.0/10", 2000, 2700, 3600, 4500, 3377, 5014, 6335, False, "Zero-debt captive tractor engine supplier; wonderful business at fair price — wait for ₹2,200-2,500"),
+    ("Solar Industries India", "SOLARINDS", "NSE", "9.1/10", 5600, 8000, 10400, 13600, 4539, 7650, 13411, False, "Wonderful explosives+defence moat; 90x PE, zero margin of safety; AVOID, watch ₹5,600-7,650"),
+    # ── IT & Tech (5) ──
+    ("Zensar Technologies", "ZENSARTECH", "NSE", "6.7/10", 450, 650, 900, 1107, 665, 1107, 1316, False, "Cash-rich mid-tier IT; record order book; qualified buy at ₹536 with 3-5yr horizon"),
+    ("Sonata Software", "SONATSOFTW", "NSE", "6.3/10", 266, 380, 500, 607, 226, 500, 607, False, "Fair IT company at wonderful price; margin recovery needed; accumulate ₹220-280"),
+    ("CMS Info Systems", "CMSINFO", "NSE", "7.4/10", 240, 320, 400, 500, 354, 671, 943, False, "Good-not-wonderful cash mgmt leader; attractive at ₹298; managed services pivot under scrutiny"),
+    ("Mastek", "MASTEK", "NSE", "6.8/10", 1500, 2200, 3280, 4250, 2578, 4252, 5125, False, "UK govt IT franchise + Oracle Cloud; 13.4x PE at 5-yr low; fat pitch with 32-47% MoS"),
+    ("Systango Technologies", "SYSTANGO", "NSE", "6.7/10", 200, 275, 400, 550, 709, 1286, 1717, False, "Debt-free micro-cap IT services; cheap at 11.5x PE but narrow moat and high client concentration"),
     # ── Pharma & Chemicals (2) ──
-    ("Laurus Labs", "LAURUSLABS", "NSE", "6.3/10", 250, 600, 850, 1100, 444, 673, 889, False, "World's largest ARV API supplier + growing CDMO; founder-CEO. Cyclical, capital-intensive"),
-    ("Kronox Lab Sciences", "KRONOX", "NSE", "7.7/10", 100, 130, 178, 338, 130, 260, 338, False, "High-purity specialty fine chemicals; 30%+ OPM, zero debt. Micro-cap switching cost moat"),
+    ("Laurus Labs", "LAURUSLABS", "NSE", "6.5/10", 400, 600, 850, 1100, 444, 673, 889, False, "Good pharma/CDMO at crazy price; 72x PE, negative FCF. Avoid; watchlist at ₹500-700"),
+    ("Kronox Lab Sciences", "KRONOX", "NSE", "7.9/10", 100, 130, 178, 338, 130, 260, 338, False, "High-quality specialty chemicals; zero debt, micro-cap moat; at fair value; buy below ₹115"),
     # ── Metals & Mining (4) ──
-    ("NMDC", "NMDC", "NSE", "6.0/10", 55, 74, 103, 129, 135, 171, 218, False, "India's largest iron ore miner; low-cost producer, zero debt. Fair value; accumulate on dips"),
-    ("Vedanta", "VEDL", "NSE", "4.8/10", 400, 560, 660, 853, 556, 653, 853, True, "Commodity conglomerate; governance concerns, high leverage. Overvalued vs normalised earnings"),
-    ("National Aluminium Company", "NATIONALUM", "NSE", "6.7/10", 145, 243, 340, 437, 188, 800, 968, False, "Low-cost aluminium PSU at cyclical peak; normalised IV ₹188; accumulate at 1.5-2x book"),
-    ("Bharat Coking Coal", "BHARATCOAL", "NSE", "4.7/10", 16, 25, 35, 49, 21, 23, 27, True, "Cyclical PSU coal miner; overvalued vs mid-cycle IV; AVOID, revisit below ₹25"),
-    # ── Energy & Utilities (2) ──
-    ("NTPC", "NTPC", "NSE", "6.8/10", 242, 314, 386, 483, 355, 531, 700, False, "Regulated utility; fully valued at 16.4x PE; HOLD/WAIT, buy below ₹314"),
-    ("Advait Energy Transitions", "ADVAIT", "NSE", "5.8/10", 800, 1200, 1800, 2200, 853, 3320, 5511, False, "Good EPC growth biz, narrow moat; bimodal valuation; avoid >₹1,200; buy below ₹800"),
+    ("NMDC", "NMDC", "NSE", "6.0/10", 55, 74, 103, 129, 135, 171, 218, False, "High-quality iron ore PSU at fair value; hold if owned; accumulate on dips to ₹55-74"),
+    ("Vedanta", "VEDL", "NSE", "4.8/10", 400, 560, 660, 853, 556, 653, 853, False, "Commodity conglomerate; governance risk, negative MoS at ₹780; wait for ₹450-550"),
+    ("National Aluminium Company", "NATIONALUM", "NSE", "6.7/10", 145, 243, 340, 437, 188, 800, 968, False, "Best-run PSU aluminium at cyclical peak; do not initiate; wait for ₹145-200 zone"),
+    ("Bharat Coking Coal", "BHARATCOAL", "NSE", "5.2/10", 17, 25, 35, 49, 21, 23, 27, False, "Commodity PSU; cyclical earnings, no pricing power, no insider stake. AVOID at ₹35.80"),
+    # ── Energy & Utilities (3) ──
+    ("NTPC", "NTPC", "NSE", "6.8/10", 242, 314, 386, 483, 355, 531, 700, False, "Well-run regulated utility; fully valued at ₹396; HOLD/WAIT; accumulate below ₹314"),
+    ("Advait Energy Transitions", "ADVAIT", "NSE", "5.8/10", 800, 1200, 1800, 2200, 1812, 3320, 5511, False, "Good EPC compounder; narrow moat; bimodal margin trajectory; avoid ₹1,900, buy below ₹1,200"),
+    ("Waaree Energies", "WAAREEENER", "NSE", "7.8/10", 2200, 2800, 3800, 5000, 3347, 5095, 7959, False, "India's #1 solar mfr; 35% ROCE, ₹60k Cr order book; fair-valued; accumulate below ₹2,800"),
     # ── Aviation & Services (2) ──
-    ("InterGlobe Aviation", "INDIGO", "NSE", "6.2/10", 2800, 4130, 5260, 11839, 4511, 8107, 11839, False, "India's dominant LCC; fair-priced; accumulate on dips below ₹4,000-4,200"),
-    ("BLS International", "BLS", "NSE", "8.4/10", 188, 250, 344, 470, 265, 694, 937, False, "Toll-bridge on global visa outsourcing; BUY with 57% MoS to Base IV ₹694"),
+    ("InterGlobe Aviation", "INDIGO", "NSE", "6.2/10", 2800, 4130, 5260, 11839, 4511, 8107, 11839, False, "India's dominant LCC at fair value; cyclical headwinds; accumulate on dips below ₹4,000-4,200"),
+    ("BLS International", "BLS", "NSE", "8.4/10", 188, 250, 344, 470, 431, 694, 937, False, "Toll-bridge on global mobility; BUY at ₹296 with 57% MoS on Base IV ₹694; PEG ~0.5x"),
     # ── Finance (1) ──
-    ("IRFC", "IRFC", "NSE", "7.0/10", 52, 69, 86, 107, 43, 60, 91, False, "Govt-backed NBFC, zero NPAs; borderline returns at ₹92 (2.14x book); accumulate ₹52-69"),
+    ("IRFC", "IRFC", "NSE", "7.0/10", 52, 69, 86, 107, 43, 60, 91, False, "Govt-backed railway financier; borderline at ₹92 (2.1x book); attractive below ₹69"),
     # ── Commodities (1) ──
-    ("Aelea Commodities", "544213", "BSE", "4.0/10", 41, 68, 115, 170, 68, 113, 167, True, "No-moat cashew processor; overpriced at 3.9x book; never generated positive FCF; avoid"),
+    ("Aelea Commodities", "544213", "BSE", "4.0/10", 41, 68, 115, 170, 41, 68, 113, True, "No-moat cashew processor; overvalued in 3 of 4 DCF scenarios; buy only below ₹68"),
+    # ── Cables & Manufacturing (2) ──
+    ("Polycab India", "POLYCAB", "NSE", "9.0/10", 5235, 6630, 8375, 10470, 4740, 5729, 7450, False, "India's #1 cables co; best-in-class quality but priced above DCF IV; wait for ~₹5,700"),
+    ("ZF Commercial Vehicle", "ZFCVINDIA", "NSE", "8.4/10", 5440, 7823, 10194, 12500, 5440, 7823, 10194, False, "ADAS/braking leader; regulatory moat widening but deeply overvalued at ₹14,727"),
+    # ── Electrical Equipment — Transformers (1) ──
+    ("Shilchar Technologies", "SHILCTECH", "NSE", "8.5/10", 2430, 3240, 4536, 5670, 5559, 8020, 13858, False, "Debt-free transformer maker; 50%+ ROE; capacity doubling 2027; 36% MoS at CMP — BUY"),
+    # ── Paper & Niche Manufacturing (1) ──
+    ("Shreyans Industries", "SHREYANIND", "NSE", "5.7/10", 153, 229, 381, 534, 421, 569, 727, False, "Deep-value cigar butt; investment portfolio exceeds market cap; paper cycle recovery optionality"),
+    # ── Tyres (1) ──
+    ("JK Tyre & Industries", "JKTYRE", "NSE", "5.0/10", 242, 323, 404, 511, 372, 537, 800, False, "Fair improving cyclical; D/E 0.81x, ROCE 16%; base IV ₹537 with ~28% MoS; fair price not bargain"),
+    # ── Steel (2) ──
+    ("JSW Steel", "JSWSTEEL", "NSE", "5.0/10", 340, 499, 794, 1089, 281, 411, 787, False, "Massively overvalued commodity steel at 57x normalised earnings; AVOID; wait for ₹281-411"),
+    ("Steel Authority of India", "SAIL", "NSE", "3.4/10", 117, 146, 190, 248, 71, 100, 155, True, "Commodity PSU steel; no moat, 6% ROE, trading at ~2x intrinsic value; avoid above ₹117"),
+    # ── Solar EPC (1) ──
+    ("Waaree Renewable Tech", "WAAREERTL", "NSE", "7.2/10", 600, 900, 1400, 2000, 1439, 2912, 3923, False, "Solar EPC compounder; 84% ROCE, nearly debt-free; fair-valued at CMP; accumulate below ₹900"),
+    # ── Hotels (2) ──
+    ("Benares Hotels", "BENARAS", "BSE", "7.9/10", 6000, 7500, 9500, 11500, 4648, 9340, 14440, False, "Wonderful debt-free Taj franchise in Varanasi; fully priced at ₹10,290; target entry ₹6,500-7,500"),
+    ("Indian Hotels Company", "INDHOTEL", "NSE", "8.7/10", 310, 450, 550, 700, 308, 531, 688, False, "Tata Taj brand; capital-light compounder; overvalued at 45-50x normalised PE — wait for ₹310-450"),
+    # ── Infrastructure EPC (2) ──
+    ("Afcons Infrastructure", "AFCONS", "NSE", "5.0/10", 199, 265, 331, 397, 300, 502, 621, False, "Quality EPC; 53.5% promoter pledge, shrinking order book, negative FCF; PASS at ₹325; buy ₹200-265"),
+    ("SPML Infra", "SPMLINFRA", "NSE", "4.3/10", 74, 105, 158, 210, 104, 197, 383, True, "Turnaround EPC contractor; debt cut from ₹1,844Cr to ₹369Cr but no moat; fully valued at ₹190; buy ₹105-140"),
+    # ── Energy — Wind (1) ──
+    ("Suzlon Energy", "SUZLON", "NSE", "6.2/10", 25, 43, 60, 80, 43, 56, 87, False, "Genuine wind turnaround; zero margin of safety at 49x normalised PE; wait for ₹25-43 entry"),
+    # ── Two-Wheelers & Holdco (3) ──
+    ("TVS Motor Company", "TVSMOTOR", "NSE", "8.3/10", 1500, 2100, 2800, 3500, 1690, 2675, 4606, False, "World's 3rd largest 2W maker; EV leader; 57x PE demands perfection — buy below ₹2,100"),
+    ("TVS Holdings", "TVSHLTD", "NSE", "8.2/10", 8394, 11752, 15110, 18468, 23000, 38600, 50500, False, "India's top 2W holdco at deep NAV discount; 25%+ ROE compounder; accumulate below ₹11,752"),
+    # ── Consumer Staples (1) ──
+    ("Varun Beverages", "VBL", "NSE", "7.9/10", 225, 288, 377, 494, 248, 415, 542, False, "Wonderful PepsiCo bottler franchise; no MoS at ₹411; wait for 30x PE (~₹270) to buy"),
+    # ── Solar Manufacturing (1) ──
+    ("Premier Energies", "PREMIERENE", "NSE", "6.2/10", 663, 850, 1200, 1500, 780, 1493, 2494, False, "Policy-dependent solar manufacturer; cyclical, capital-hungry; fair value ~₹1,042; avoid above ₹1,200"),
+    # ── Metals (1) ──
+    ("Tata Steel", "TATASTEEL", "NSE", "4.7/10", 61, 91, 122, 152, 28, 115, 234, True, "Commodity cyclical; heavy debt, mediocre ROE through cycle; priced at historic-peak 2.4x book — avoid"),
+    # ── Finance — Banking (2) ──
+    ("State Bank of India", "SBIN", "NSE", "7.0/10", 641, 833, 1154, 1410, 915, 1255, 1675, False, "Good Bank at Fair Price; turnaround complete; 17% ROE; BV compounds 12-14%/yr; add on dips <₹850"),
+    ("South Indian Bank", "SOUTHBANK", "NSE", "5.9/10", 27, 38, 50, 67, 33, 42, 71, False, "Turnaround bank below book value; GNPA near-halved but lacks moat; buy below ₹38"),
+    # ── Specialty Chemicals (1) ──
+    ("Tanfac Industries", "TANFACIND", "NSE", "7.9/10", 850, 1360, 2040, 2720, 788, 1991, 3114, False, "India's largest fluorine chemicals; 42% ROCE; fully valued at 13x P/B; wait for ₹1,360-₹1,700"),
+    # ── Consumer Discretionary — Jewellery (1) ──
+    ("Titan Company", "TITAN", "NSE", "8.0/10", 2148, 2953, 3758, 5369, 2181, 3946, 6525, False, "Outstanding franchise; 77x PE leaves no MoS — HOLD if owned, PASS for new positions"),
 ]
-
 NUM = len(companies)
 DATA_ROW_START = 2  # 0-indexed (row 3 in Excel)
 DATA_ROW_END = DATA_ROW_START + NUM - 1
